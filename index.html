@@ -1,0 +1,875 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGECRAFT STUDIO | Turn Your Idea Into a Published Bestseller</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#111111',
+                        tangerine: {
+                            DEFAULT: '#F97316',
+                            dark: '#EA580C',
+                            soft: '#FFF3E8',
+                        },
+                        apricot: {
+                            DEFAULT: '#FB923C',
+                            light: '#FDBA74',
+                            soft: '#FFEDD5',
+                        },
+                        paper: '#FFFBF7',
+                        stoneborder: '#E8E2DC',
+                    },
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        tightest: '-0.025em',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Editorial card elevation and active funnel selection */
+        .service-card {
+            transition: transform 0.22s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-3px);
+            border-color: #FB923C;
+            box-shadow: 0 18px 30px -14px rgba(249, 115, 22, 0.22);
+        }
+        .service-card.active-card {
+            border-color: #F97316 !important;
+            background-color: #FFF3E8;
+            box-shadow: 0 0 0 2px #F97316, 0 16px 28px -12px rgba(249, 115, 22, 0.24);
+        }
+        /* Warm light-orange & charcoal mesh glow (zero green, blue, or burgundy) */
+        .hero-mesh {
+            background-image:
+                radial-gradient(ellipse 60% 50% at 50% -10%, rgba(249, 115, 22, 0.26), transparent),
+                radial-gradient(ellipse 45% 40% at 88% 35%, rgba(251, 146, 60, 0.16), transparent),
+                radial-gradient(ellipse 40% 40% at 12% 80%, rgba(253, 186, 116, 0.12), transparent);
+        }
+        /* Custom range slider styling */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: #E8E2DC;
+            height: 6px;
+            border-radius: 9999px;
+            outline: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 9999px;
+            background: #F97316;
+            border: 3px solid #FFFFFF;
+            box-shadow: 0 2px 8px rgba(17, 17, 17, 0.28);
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.1);
+        }
+        /* FAQ Accordion smooth transition */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.28s ease-out;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 320px;
+        }
+        .faq-item.open .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-paper text-obsidian font-sans antialiased selection:bg-apricot-soft selection:text-obsidian pb-20 md:pb-0">
+
+    <!-- 1. STICKY TOP NAVIGATION (Clean Text-Only Wordmark Logo) -->
+    <header class="sticky top-0 z-50 bg-obsidian/95 backdrop-blur-lg border-b border-apricot/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+            <a href="#" class="inline-flex items-baseline gap-2.5 group focus:outline-none shrink-0">
+                <span class="font-display text-lg sm:text-xl font-extrabold tracking-tight text-white">PAGECRAFT</span>
+                <span class="font-sans text-[11px] sm:text-xs font-semibold tracking-[0.28em] text-apricot-light uppercase">STUDIO</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-300">
+                <a href="#services" class="hover:text-apricot-light transition">Services</a>
+                <a href="#calculator" class="hover:text-apricot-light transition">Calculators</a>
+                <a href="#blueprint" class="hover:text-apricot-light transition">45-Day Blueprint</a>
+                <a href="#reviews" class="hover:text-apricot-light transition">Reviews</a>
+                <a href="#faq" class="hover:text-apricot-light transition">FAQ</a>
+            </nav>
+
+            <a href="#book" data-calendar-cta class="inline-flex items-center gap-2 bg-tangerine hover:bg-tangerine-dark text-white border border-apricot-light/40 text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-full shadow-lg transition whitespace-nowrap">
+                <i data-lucide="calendar" class="w-4 h-4 text-apricot-soft"></i>
+                <span>Live Calendar</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (Live Calendar CTA + Get Custom Quote CTA, No Explicit Low-Ticket Badges) -->
+    <section class="relative bg-obsidian hero-mesh text-white overflow-hidden pt-14 pb-16 sm:pt-24 sm:pb-24 lg:pt-28 lg:pb-28 border-b border-apricot/20">
+        <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(251,146,60,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(251,146,60,0.05)_1px,transparent_1px)] bg-[size:52px_52px]"></div>
+
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-apricot/40 text-apricot-light text-xs sm:text-sm font-medium mb-7">
+                <span class="w-2 h-2 rounded-full bg-apricot"></span>
+                Editorial Sprints • Ghostwriting, Publishing, Audio &amp; Animation
+            </div>
+
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.1] tracking-tightest mb-6">
+                Turn Your Idea Into a Published Bestseller—<span class="text-apricot-light">Without Writing a Word.</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg lg:text-xl text-neutral-300 leading-relaxed mb-9">
+                Full-service <strong class="text-white font-semibold">ghostwriting, publishing, proofreading, author representation, children's animated books, audiobooks, and book trailers</strong>—scoped cleanly on your consultation call.
+            </p>
+
+            <!-- Funnel Ladder Strip (No explicit low-ticket pricing badges) -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto mb-10 text-left">
+                <div class="rounded-2xl bg-white/[0.06] border border-apricot/30 px-4 py-3">
+                    <p class="text-[10px] font-bold uppercase tracking-widest text-apricot-light">Stage 1 • Foundation</p>
+                    <p class="text-sm font-bold text-white mt-0.5">Audit, Proofreading &amp; KDP Setup</p>
+                </div>
+                <div class="rounded-2xl bg-white/[0.06] border border-apricot/30 px-4 py-3">
+                    <p class="text-[10px] font-bold uppercase tracking-widest text-apricot-light">Stage 2 • Production</p>
+                    <p class="text-sm font-bold text-white mt-0.5">Ghostwriting &amp; Series Architecture</p>
+                </div>
+                <div class="rounded-2xl bg-white/[0.06] border border-apricot/30 px-4 py-3">
+                    <p class="text-[10px] font-bold uppercase tracking-widest text-apricot-light">Stage 3 • Expansion</p>
+                    <p class="text-sm font-bold text-white mt-0.5">Animated Books, Trailers &amp; Audio</p>
+                </div>
+            </div>
+
+            <!-- Dual CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                <a href="#book" data-calendar-cta class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-apricot-soft hover:bg-white text-obsidian font-bold px-8 py-4 rounded-full shadow-xl transition text-base">
+                    <i data-lucide="calendar-check" class="w-5 h-5 text-tangerine-dark"></i>
+                    Live Calendar
+                </a>
+                <a href="#quote-card" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-tangerine/90 hover:bg-tangerine text-white font-semibold px-8 py-4 rounded-full border border-apricot-light/40 transition text-base">
+                    <i data-lucide="file-signature" class="w-4 h-4 text-apricot-soft"></i>
+                    Get Custom Quote
+                </a>
+            </div>
+
+            <!-- Realistic Trust Strip -->
+            <div class="flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-xs sm:text-sm font-medium text-neutral-300 pt-6 border-t border-apricot/20 max-w-4xl mx-auto">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="award" class="w-4 h-4 text-apricot"></i>
+                    <span>79+ Published Authors</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="star" class="w-4 h-4 text-apricot fill-apricot"></i>
+                    <span>4.9/5 Average Rating</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-apricot"></i>
+                    <span>100% Ownership &amp; NDA</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="globe" class="w-4 h-4 text-apricot"></i>
+                    <span>Global KDP &amp; Audible Release</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. INTERACTIVE SERVICES GRID (All 10 Services Card Funnel) -->
+    <section id="services" class="py-16 sm:py-24 bg-paper border-b border-stoneborder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-tangerine-dark mb-2">Interactive Card Funnel</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tightest mb-4">
+                    Ten End-to-End Author Services
+                </h2>
+                <p class="text-neutral-600 text-sm sm:text-base">
+                    Click any service card to <span class="text-tangerine-dark font-semibold">auto-select it into the quote form</span> and jump straight to your brief.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5" id="services-grid">
+                <button type="button" onclick="selectService('Ghostwriting', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="pen-tool" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Ghostwriting</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Fiction, memoirs, and executive books written in your voice under strict NDA.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Publishing', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="book-open" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Publishing</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Editorial covers, interior formatting, ISBN/ASIN setup, and global KDP release.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Proofreading', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="check-square" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Proofreading</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Line editing, continuity checks, and press-ready proofreading tailored on your call.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Author profile', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="badge-check" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Author profile</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Verified Amazon Author Central, Goodreads setup, and authority bios.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Author online representation', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="globe-2" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Author online representation</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Bespoke author websites, media kits, and digital positioning that converts.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Author Social media pages', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="share-2" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Author Social media pages</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Cohesive Instagram, TikTok, and Facebook author channels built for ads.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Book trailers', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="clapperboard" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Book trailers</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Cinematic launch trailers tailored for paid social campaigns and pages.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Children Animated books', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Children Animated books</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Illustrated stories brought alive with motion, voice narration, and audio.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Audiobooks', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="headphones" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Audiobooks</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Studio narration, mastering, and ACX-ready files for Audible &amp; Spotify.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+
+                <button type="button" onclick="selectService('Book series', this)" class="service-card text-left p-5 sm:p-6 rounded-2xl bg-white border border-stoneborder flex flex-col justify-between group cursor-pointer focus:outline-none">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4 group-hover:bg-tangerine group-hover:text-white transition">
+                            <i data-lucide="library" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display text-base font-bold text-obsidian mb-1.5">Book series</h3>
+                        <p class="text-xs text-neutral-500 leading-relaxed mb-4">Multi-volume story bibles, matching jackets, and release cadence planning.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-obsidian group-hover:text-tangerine-dark group-hover:gap-2 transition-all">
+                        Select Service <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-tangerine"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FIXED-HEIGHT, NON-JUMPING DUAL CALCULATORS (#calculator) -->
+    <section id="calculator" class="scroll-mt-16 py-16 sm:py-24 bg-white border-b border-stoneborder">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-tangerine-dark mb-2">Interactive Planning Suite</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tightest mb-3">
+                    Project Cost &amp; Royalty Calculators
+                </h2>
+                <p class="text-neutral-600 text-sm sm:text-base">
+                    Check a welcoming starter estimate in Tab 1; Tab 2 models your own Amazon KDP royalty earnings with zero agency cut on royalties.
+                </p>
+            </div>
+
+            <!-- Dual Tab Switcher -->
+            <div class="flex justify-center mb-7">
+                <div class="inline-flex p-1.5 rounded-full bg-paper border border-stoneborder">
+                    <button type="button" id="tab-cost-btn" onclick="switchCalcTab('cost')" aria-selected="true" class="px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-tangerine text-white transition cursor-pointer">
+                        1. Project Cost &amp; Timeline Estimator
+                    </button>
+                    <button type="button" id="tab-royalty-btn" onclick="switchCalcTab('royalty')" aria-selected="false" class="px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-neutral-600 hover:text-obsidian transition cursor-pointer">
+                        2. Amazon KDP Royalty Calculator
+                    </button>
+                </div>
+            </div>
+
+            <!-- Fixed-Height Non-Jumping Container on Desktop, Fluid on Mobile -->
+            <div class="bg-paper rounded-3xl border border-stoneborder shadow-lg overflow-hidden lg:h-[470px]">
+                <!-- TAB 1: Project Cost & Timeline Estimator -->
+                <div id="panel-cost" class="grid grid-cols-1 lg:grid-cols-12 h-full">
+                    <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="calcFormat" class="block text-xs font-bold uppercase tracking-wide text-neutral-600 mb-1.5">Service Format</label>
+                                <select id="calcFormat" onchange="updateCostEstimate()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-stoneborder focus:border-tangerine outline-none text-sm font-semibold text-obsidian cursor-pointer">
+                                    <option value="editing">Editing &amp; Proofreading</option>
+                                    <option value="publishing">Publishing &amp; KDP Setup</option>
+                                    <option value="children">Children Animated Book</option>
+                                    <option value="representation">Author Profile &amp; Web</option>
+                                    <option value="ghostwriting">Ghostwriting</option>
+                                    <option value="series">Multi-Book Series</option>
+                                </select>
+                            </div>
+                            <div>
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <label for="calcWords" class="text-xs font-bold uppercase tracking-wide text-neutral-600">Manuscript Length</label>
+                                    <span id="calcWordsLabel" class="text-xs font-bold text-tangerine-dark">25,000 words</span>
+                                </div>
+                                <input type="range" id="calcWords" min="5000" max="90000" step="5000" value="25000" oninput="updateCostEstimate()" class="w-full mt-2.5">
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-wide text-neutral-600 mb-2.5">Optional Add-Ons</p>
+                            <div class="grid grid-cols-2 gap-2.5 text-xs sm:text-sm">
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-stoneborder cursor-pointer hover:border-apricot transition">
+                                    <input type="checkbox" id="addon-audiobook" onchange="updateCostEstimate()" class="accent-[#F97316] w-4 h-4">
+                                    <span class="font-medium text-obsidian">Audiobook</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-stoneborder cursor-pointer hover:border-apricot transition">
+                                    <input type="checkbox" id="addon-trailer" onchange="updateCostEstimate()" class="accent-[#F97316] w-4 h-4">
+                                    <span class="font-medium text-obsidian">Book Trailer</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-stoneborder cursor-pointer hover:border-apricot transition">
+                                    <input type="checkbox" id="addon-website" onchange="updateCostEstimate()" class="accent-[#F97316] w-4 h-4">
+                                    <span class="font-medium text-obsidian">Author Website</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-stoneborder cursor-pointer hover:border-apricot transition">
+                                    <input type="checkbox" id="addon-social" onchange="updateCostEstimate()" class="accent-[#F97316] w-4 h-4">
+                                    <span class="font-medium text-obsidian">Social Pages</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <p class="text-xs text-neutral-500">
+                            Indicative planning range only—final scope and milestones are confirmed on your strategy call.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-obsidian text-white p-6 sm:p-8 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-apricot/25">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-apricot-light">Estimated Investment</span>
+                            <div id="calcPriceOutput" class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">$300 – $500</div>
+                            <div class="mt-4 pt-4 border-t border-apricot/20 flex items-center justify-between text-sm">
+                                <span class="text-neutral-300">Estimated Timeline</span>
+                                <span id="calcTimelineOutput" class="font-bold text-apricot-light">2–4 Weeks</span>
+                            </div>
+                            <div class="mt-3 flex items-center justify-between text-sm">
+                                <span class="text-neutral-300">Rights &amp; NDA</span>
+                                <span class="font-semibold text-white">100% Author Owned</span>
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="lockEstimateAndBook()" class="mt-6 w-full bg-tangerine hover:bg-tangerine-dark text-white font-extrabold py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2 text-sm cursor-pointer">
+                            <i data-lucide="lock" class="w-4 h-4"></i>
+                            <span>Lock Estimate &amp; Get Quote</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TAB 2: Amazon KDP Royalty Calculator -->
+                <div id="panel-royalty" class="hidden grid-cols-1 lg:grid-cols-12 h-full">
+                    <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+                        <div class="space-y-5">
+                            <div>
+                                <div class="flex items-center justify-between mb-2">
+                                    <label for="royaltyPrice" class="text-xs font-bold uppercase tracking-wide text-neutral-600">Target Retail Price</label>
+                                    <span id="royaltyPriceLabel" class="text-sm font-bold text-tangerine-dark">$14.99</span>
+                                </div>
+                                <input type="range" id="royaltyPrice" min="4.99" max="29.99" step="0.50" value="14.99" oninput="updateRoyaltyCalc()" class="w-full">
+                            </div>
+
+                            <div>
+                                <div class="flex items-center justify-between mb-2">
+                                    <label for="royaltySales" class="text-xs font-bold uppercase tracking-wide text-neutral-600">Estimated Monthly Sales</label>
+                                    <span id="royaltySalesLabel" class="text-sm font-bold text-tangerine-dark">250 copies / mo</span>
+                                </div>
+                                <input type="range" id="royaltySales" min="25" max="2500" step="25" value="250" oninput="updateRoyaltyCalc()" class="w-full">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="p-4 rounded-2xl bg-white border border-stoneborder">
+                                <p class="text-[11px] font-bold uppercase tracking-wide text-neutral-500">Est. eBook Share</p>
+                                <p id="royaltyEbook" class="font-display text-lg font-extrabold text-obsidian mt-1">$710/mo</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white border border-stoneborder">
+                                <p class="text-[11px] font-bold uppercase tracking-wide text-neutral-500">Est. Print Share</p>
+                                <p id="royaltyPrint" class="font-display text-lg font-extrabold text-obsidian mt-1">$360/mo</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-obsidian text-white p-6 sm:p-8 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-apricot/25">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-apricot-light">Projected Author Royalties</span>
+                            <div id="royaltyMonthly" class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">$1,070 / mo</div>
+                            <div class="mt-4 pt-4 border-t border-apricot/25 flex items-center justify-between text-sm">
+                                <span class="text-neutral-300">Annualized Potential</span>
+                                <span id="royaltyYearly" class="font-bold text-apricot-light">$12,840 / yr</span>
+                            </div>
+                            <p class="mt-3 text-xs text-neutral-300 leading-relaxed">
+                                Blended 60/40 digital &amp; print illustration. You keep 100% of KDP royalties.
+                            </p>
+                        </div>
+
+                        <a href="#book" data-calendar-cta class="mt-6 w-full bg-apricot-soft hover:bg-white text-obsidian font-extrabold py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2 text-sm">
+                            <i data-lucide="calendar" class="w-4 h-4 text-tangerine-dark"></i>
+                            <span>Live Calendar</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LEAD MAGNET: 45-DAY AUTHOR LAUNCH & BESTSELLER BLUEPRINT -->
+    <section id="blueprint" class="scroll-mt-16 py-12 sm:py-16 bg-paper">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-obsidian hero-mesh border border-apricot/35 p-7 sm:p-10 lg:p-12 shadow-xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 text-white">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-apricot-soft text-obsidian text-xs font-extrabold uppercase tracking-wider mb-4">
+                            <i data-lucide="file-text" class="w-3.5 h-3.5 text-tangerine-dark"></i> Free Fast-Track Lead Magnet
+                        </span>
+                        <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-3">
+                            The 45-Day Author Launch &amp; Bestseller Blueprint
+                        </h3>
+                        <p class="text-neutral-300 text-sm sm:text-base max-w-xl mb-4">
+                            Includes our <strong>45-Day Sprint Roadmap</strong>, <strong>Amazon KDP 7-Keyword Formula</strong>, <strong>High-Converting Blurb Template</strong>, <strong>ISBN vs. ASIN Checklist</strong>, <strong>ARC Review Strategy</strong>, and <strong>3-Tier Pricing Matrix</strong>.
+                        </p>
+                        <div class="flex flex-wrap gap-2 text-[11px] font-semibold text-apricot-light">
+                            <span class="px-2.5 py-1 rounded-full bg-white/10 border border-apricot/25">7-Keyword Formula</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/10 border border-apricot/25">Blurb Template</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/10 border border-apricot/25">ISBN vs. ASIN</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/10 border border-apricot/25">ARC Strategy</span>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5">
+                        <form id="blueprint-form" class="space-y-3 bg-white/5 p-5 rounded-2xl border border-apricot/25">
+                            <input type="text" id="bpName" required placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-white text-obsidian text-sm outline-none focus:ring-2 focus:ring-tangerine">
+                            <input type="email" id="bpEmail" required placeholder="Email for Blueprint Delivery" class="w-full px-4 py-3 rounded-xl bg-white text-obsidian text-sm outline-none focus:ring-2 focus:ring-tangerine">
+                            <!-- Clean arrow-free download button -->
+                            <button type="submit" class="w-full bg-tangerine hover:bg-tangerine-dark text-white font-extrabold py-3.5 rounded-xl transition flex items-center justify-center text-sm cursor-pointer">
+                                Download Free 45-Day Blueprint
+                            </button>
+                            <button type="button" onclick="openBlueprintModal()" class="w-full bg-white/5 hover:bg-white/15 text-apricot-light border border-apricot/40 font-semibold py-2.5 rounded-xl transition text-xs cursor-pointer">
+                                Preview Blueprint Now
+                            </button>
+                        </form>
+                        <div id="blueprint-success" class="hidden bg-white/10 border border-apricot/50 text-white p-5 rounded-2xl text-center">
+                            <i data-lucide="check-circle-2" class="w-7 h-7 text-apricot-light mx-auto mb-2"></i>
+                            <p class="font-bold text-sm mb-1">45-Day Blueprint Downloaded!</p>
+                            <p class="text-xs text-neutral-300 mb-3">Open the file in your browser and press Ctrl/Cmd+P to save as PDF.</p>
+                            <div class="flex items-center justify-center gap-4">
+                                <button type="button" onclick="openBlueprintModal()" class="text-xs font-bold text-apricot-light underline cursor-pointer">Preview Blueprint Now</button>
+                                <button type="button" onclick="downloadBlueprintFile()" class="text-xs font-bold text-white underline cursor-pointer">Download again</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEAD MAGNET PREVIEW MODAL -->
+    <div id="blueprint-modal" class="hidden fixed inset-0 z-50 bg-obsidian/80 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center">
+        <div class="bg-white text-obsidian rounded-3xl max-w-3xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-apricot/40 overflow-hidden">
+            <div class="flex items-center justify-between px-6 py-4 bg-obsidian text-white border-b border-apricot/30">
+                <div>
+                    <p class="text-[11px] font-bold uppercase tracking-widest text-apricot-light">PAGECRAFT STUDIO • FREE RESOURCE</p>
+                    <h4 class="font-display text-lg font-extrabold">The 45-Day Author Launch &amp; Bestseller Blueprint</h4>
+                </div>
+                <button type="button" onclick="closeBlueprintModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-tangerine text-white flex items-center justify-center transition cursor-pointer" aria-label="Close modal">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="p-6 overflow-y-auto space-y-4 text-sm leading-relaxed text-neutral-700">
+                <div class="p-4 rounded-2xl bg-tangerine-soft border border-apricot/30">
+                    <h5 class="font-display font-bold text-tangerine-dark mb-1">1. Fast-Track 45-Day Launch Roadmap</h5>
+                    <p><strong>Days 1–15:</strong> NDA, hook &amp; outline/draft audit. <strong>Days 16–30:</strong> Proofreading, cover, interior &amp; KDP/ASIN upload. <strong>Days 31–45:</strong> ARC reviews, trailer ads &amp; ranking push.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-paper border border-stoneborder">
+                    <h5 class="font-display font-bold text-obsidian mb-1">2. Amazon KDP 7-Keyword Formula</h5>
+                    <p>Use all 7 backend boxes for buyer-intent phrases (no repeated words or competitor names). Pair with 2 niche categories for strong launch visibility.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-paper border border-stoneborder">
+                    <h5 class="font-display font-bold text-obsidian mb-1">3. High-Converting Blurb Template</h5>
+                    <p><strong>Hook:</strong> 1-sentence stakes. <strong>Conflict:</strong> What the reader faces. <strong>Payoff:</strong> Transformation or twist. <strong>Proof + CTA:</strong> Authority line &amp; buy prompt.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-paper border border-stoneborder">
+                    <h5 class="font-display font-bold text-obsidian mb-1">4. ISBN vs. Free Amazon ASIN Checklist</h5>
+                    <p>Use free KDP ASIN for fast eBook testing; buy your own ISBN if you want full publisher-of-record control across print retailers and multi-volume series.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-paper border border-stoneborder">
+                    <h5 class="font-display font-bold text-obsidian mb-1">5. ARC Review Strategy &amp; 3-Tier Pricing Matrix</h5>
+                    <p>Send 15–25 ARC copies 14 days pre-launch. Price promo eBooks at $0.99–$2.99, evergreen eBooks at $4.99–$9.99, and print editions at $14.99–$24.99.</p>
+                </div>
+            </div>
+            <div class="px-6 py-4 bg-paper border-t border-stoneborder flex flex-wrap items-center justify-end gap-3">
+                <button type="button" onclick="closeBlueprintModal()" class="px-5 py-2.5 rounded-xl border border-stoneborder text-xs font-bold text-neutral-600 hover:text-obsidian cursor-pointer">Close Preview</button>
+                <button type="button" onclick="downloadBlueprintFile()" class="px-6 py-2.5 rounded-xl bg-tangerine hover:bg-tangerine-dark text-white text-xs font-extrabold cursor-pointer">Download Free 45-Day Blueprint</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. AUTHOR TESTIMONIALS WITH 4.9/5 RATING BAR (#reviews) -->
+    <section id="reviews" class="scroll-mt-16 py-16 sm:py-24 bg-white border-y border-stoneborder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-tangerine-dark mb-2">Verified Client Outcomes</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tightest mb-4">
+                    Trusted by 79+ Published Authors
+                </h2>
+                <div class="inline-flex flex-wrap items-center justify-center gap-3 bg-paper border border-stoneborder px-5 py-2.5 rounded-full">
+                    <div class="flex items-center gap-0.5 text-tangerine">
+                        <i data-lucide="star" class="w-4 h-4 fill-tangerine"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-tangerine"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-tangerine"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-tangerine"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-tangerine"></i>
+                    </div>
+                    <span class="text-sm font-bold text-obsidian">4.9/5 Average Rating • 100% Royalty Retention</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-paper p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+                    <p class="text-sm text-neutral-700 leading-relaxed mb-6">“Started with an editorial audit &amp; formatting sprint, then scaled into full ghostwriting. Full ownership stayed with me from day one.”</p>
+                    <div class="pt-4 border-t border-stoneborder">
+                        <p class="text-sm font-bold text-obsidian">Daniel Mercer</p>
+                        <p class="text-xs text-neutral-500">Author, <em>Scale Without Chaos</em></p>
+                    </div>
+                </div>
+                <div class="bg-paper p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+                    <p class="text-sm text-neutral-700 leading-relaxed mb-6">“Our children's animated book and launch trailer gave parents an instant reason to buy before release week ended.”</p>
+                    <div class="pt-4 border-t border-stoneborder">
+                        <p class="text-sm font-bold text-obsidian">Amina Noor</p>
+                        <p class="text-xs text-neutral-500">Children's Author, <em>Luna's Sky</em></p>
+                    </div>
+                </div>
+                <div class="bg-paper p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+                    <p class="text-sm text-neutral-700 leading-relaxed mb-6">“From book series architecture to our author profile and social pages, every deliverable felt cohesive and editorial.”</p>
+                    <div class="pt-4 border-t border-stoneborder">
+                        <p class="text-sm font-bold text-obsidian">Rachel Carter</p>
+                        <p class="text-xs text-neutral-500">Novelist, <em>Orbital Echo</em></p>
+                    </div>
+                </div>
+                <div class="bg-paper p-6 rounded-2xl border border-stoneborder flex flex-col justify-between">
+                    <p class="text-sm text-neutral-700 leading-relaxed mb-6">“Studio-grade audiobook narration passed ACX review cleanly and opened a second revenue stream alongside print.”</p>
+                    <div class="pt-4 border-t border-stoneborder">
+                        <p class="text-sm font-bold text-obsidian">Kamran Tariq</p>
+                        <p class="text-xs text-neutral-500">Founder &amp; Speaker</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. TRUST & NDA FAQ ACCORDION (#faq) -->
+    <section id="faq" class="scroll-mt-16 py-16 sm:py-24 bg-paper border-b border-stoneborder">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-tangerine-dark mb-2">Ownership &amp; Process</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-obsidian tracking-tightest">Trust &amp; NDA FAQ</h2>
+            </div>
+
+            <div class="space-y-3" id="faq-list">
+                <div class="faq-item open rounded-2xl border border-stoneborder bg-white overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-display text-sm sm:text-base font-bold text-obsidian">Do I retain 100% ownership and royalties?</span>
+                        <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-tangerine-dark shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p class="px-6 pb-5 text-sm text-neutral-600 leading-relaxed">Yes. You hold 100% of intellectual property rights, ISBNs, master files, and ongoing royalties from Amazon KDP, IngramSpark, and Audible.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl border border-stoneborder bg-white overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-display text-sm sm:text-base font-bold text-obsidian">Is my manuscript or concept protected by an NDA?</span>
+                        <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-tangerine-dark shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p class="px-6 pb-5 text-sm text-neutral-600 leading-relaxed">Yes. Every ghostwriting, series, and media engagement is covered by a strict Non-Disclosure Agreement prior to sharing outlines or drafts.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item rounded-2xl border border-stoneborder bg-white overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+                        <span class="font-display text-sm sm:text-base font-bold text-obsidian">How are milestones and payments structured?</span>
+                        <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-tangerine-dark shrink-0 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p class="px-6 pb-5 text-sm text-neutral-600 leading-relaxed">We finalize exact pricing on your call and divide work into clear approval milestones—outline, chapters/illustrations, proofreading, and global release.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. SPLIT CONVERSION SECTION (#book): Quote Form + Clean Live Calendar CTA Card -->
+    <section id="book" class="scroll-mt-16 py-16 sm:py-24 bg-obsidian hero-mesh text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-apricot-light mb-2">Direct Conversion</span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tightest mb-4">
+                    Request a Quote or Open Live Calendar
+                </h2>
+                <p class="text-neutral-300 text-sm sm:text-base">
+                    Submit your brief for a tailored proposal, or launch your live scheduling calendar for a 15-minute strategy call.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Quote Form Card -->
+                <div id="quote-card" class="lg:col-span-7 bg-white text-obsidian rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl border border-stoneborder">
+                    <div class="flex items-center justify-between gap-3 mb-6 pb-4 border-b border-stoneborder">
+                        <div>
+                            <h3 class="font-display text-2xl font-extrabold text-obsidian">Get a Custom Quote</h3>
+                            <p class="text-xs sm:text-sm text-neutral-500 mt-0.5">Tailored proposal within 2 business hours.</p>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold bg-tangerine-soft text-tangerine-dark px-3 py-1.5 rounded-full shrink-0">
+                            <i data-lucide="lock" class="w-3.5 h-3.5"></i> NDA Ready
+                        </span>
+                    </div>
+
+                    <div id="service-auto-banner" class="hidden mb-5 px-4 py-2.5 rounded-xl bg-tangerine-soft border border-apricot/40 text-tangerine-dark text-xs font-semibold flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-4 h-4 shrink-0"></i>
+                        <span>Selected: <strong id="banner-service-name"></strong></span>
+                    </div>
+
+                    <form id="lead-form" class="space-y-4">
+                        <div>
+                            <label for="fullName" class="block text-xs font-bold uppercase tracking-wide text-neutral-600 mb-1.5">Full Name *</label>
+                            <input type="text" id="fullName" required placeholder="e.g., Eleanor Vance" class="w-full px-4 py-3 rounded-xl bg-paper border border-stoneborder focus:bg-white focus:border-tangerine outline-none text-sm">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="email" class="block text-xs font-bold uppercase tracking-wide text-neutral-600 mb-1.5">Email Address *</label>
+                                <input type="email" id="email" required placeholder="author@domain.com" class="w-full px-4 py-3 rounded-xl bg-paper border border-stoneborder focus:bg-white focus:border-tangerine outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-wide text-neutral-600 mb-1.5">Phone / WhatsApp *</label>
+                                <input type="tel" id="phone" required placeholder="+1 (555) 000-0000" class="w-full px-4 py-3 rounded-xl bg-paper border border-stoneborder focus:bg-white focus:border-tangerine outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="serviceSelect" class="block text-xs font-bold uppercase tracking-wide text-neutral-600 mb-1.5">Service Needed *</label>
+                            <select id="serviceSelect" required class="w-full px-4 py-3 rounded-xl bg-paper border border-stoneborder focus:bg-white focus:border-tangerine outline-none text-sm cursor-pointer">
+                                <option value="">Select a service...</option>
+                                <option value="Ghostwriting">Ghostwriting</option>
+                                <option value="Publishing">Publishing</option>
+                                <option value="Proofreading">Proofreading</option>
+                                <option value="Author profile">Author profile</option>
+                                <option value="Author online representation">Author online representation</option>
+                                <option value="Author Social media pages">Author Social media pages</option>
+                                <option value="Book trailers">Book trailers</option>
+                                <option value="Children Animated books">Children Animated books</option>
+                                <option value="Audiobooks">Audiobooks</option>
+                                <option value="Book series">Book series</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="projectDetails" class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1.5">Project Brief / Estimate Notes</label>
+                            <textarea id="projectDetails" rows="3" placeholder="Share your genre, target word count, or timeline..." class="w-full px-4 py-3 rounded-xl bg-ivory border border-stoneborder focus:bg-white focus:border-forest outline-none text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-tangerine hover:bg-tangerine-dark text-white font-bold py-4 rounded-xl transition flex items-center justify-center gap-2 text-sm sm:text-base cursor-pointer">
+                            <span>Request Custom Quote</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 text-apricot-soft"></i>
+                        </button>
+                    </form>
+
+                    <div id="form-success" class="hidden text-center py-10">
+                        <div class="w-16 h-16 mx-auto rounded-full bg-tangerine-soft text-tangerine-dark flex items-center justify-center mb-4">
+                            <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-display text-2xl font-bold text-obsidian mb-2">Brief Received</h4>
+                        <p class="text-sm text-neutral-600 max-w-md mx-auto mb-6">
+                            Thank you, <strong id="success-name" class="text-obsidian"></strong>. Our editorial desk will review your <strong id="success-service" class="text-tangerine-dark"></strong> brief shortly.
+                        </p>
+                        <button type="button" onclick="resetLeadForm()" class="text-sm font-bold text-tangerine-dark underline cursor-pointer">Submit another inquiry</button>
+                    </div>
+                </div>
+
+                <!-- Clean Live Calendar CTA Card (Single CALENDLY_BOOKING_URL constant in JS) -->
+                <div class="lg:col-span-5 bg-white text-obsidian rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl border-2 border-apricot/50 flex flex-col justify-between gap-7">
+                    <div>
+                        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tangerine-soft border border-apricot/40 text-tangerine-dark text-xs font-bold uppercase tracking-wider mb-4">
+                            <i data-lucide="calendar" class="w-3.5 h-3.5"></i> Discovery Consultation
+                        </span>
+                        <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-obsidian leading-tight mb-3">
+                            15-Minute Strategy Call
+                        </h3>
+                        <p class="text-neutral-600 text-sm leading-relaxed mb-6">
+                            Review your manuscript goals, confirm scope and milestones, and map out your publishing or media rollout directly with our producers.
+                        </p>
+
+                        <ul class="space-y-3 text-sm text-neutral-700">
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check" class="w-4 h-4 text-tangerine-dark shrink-0 mt-0.5"></i>
+                                <span>NDA-protected concept &amp; series discussion</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check" class="w-4 h-4 text-tangerine-dark shrink-0 mt-0.5"></i>
+                                <span>Tailored roadmap for KDP, audio, trailers &amp; animation</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check" class="w-4 h-4 text-tangerine-dark shrink-0 mt-0.5"></i>
+                                <span>Zero obligation &amp; 100% author ownership</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-3 pt-4 border-t border-stoneborder">
+                        <a id="live-calendar-card-cta" href="#book" data-calendar-cta class="w-full bg-tangerine hover:bg-tangerine-dark text-white font-extrabold py-4 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2.5 text-sm sm:text-base">
+                            <i data-lucide="calendar-check-2" class="w-5 h-5"></i>
+                            <span>Live Calendar</span>
+                        </a>
+                        <p id="calendar-link-notice" class="hidden text-xs text-tangerine-dark text-center">
+                            Set <code class="font-mono">CALENDLY_BOOKING_URL</code> in the script to connect your live booking page.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-obsidian text-neutral-400 py-10 border-t border-apricot/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <a href="#" class="inline-flex items-baseline gap-2.5">
+                <span class="font-display text-lg font-extrabold tracking-tight text-white">PAGECRAFT</span>
+                <span class="font-sans text-[11px] font-semibold tracking-[0.28em] text-apricot-light uppercase">STUDIO</span>
+            </a>
+            <div class="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm font-medium">
+                <a href="#services" class="hover:text-apricot-light transition">Services</a>
+                <a href="#calculator" class="hover:text-apricot-light transition">Calculators</a>
+                <a href="#blueprint" class="hover:text-apricot-light transition">45-Day Blueprint</a>
+                <a href="#reviews" class="hover:text-apricot-light transition">Reviews</a>
+                <a href="#book" data-calendar-cta class="hover:text-apricot-light transition">Live Calendar</a>
+            </div>
+            <p class="text-xs text-neutral-500">&copy; 2026–2027 PAGECRAFT STUDIO. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 10. STICKY MOBILE CTA BAR -->
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-obsidian/95 backdrop-blur-md border-t border-apricot/25 px-4 py-3 flex items-center gap-3">
+        <a href="#calculator" class="flex-1 inline-flex items-center justify-center gap-1.5 bg-white/10 text-white font-semibold py-3 rounded-full border border-apricot/35 text-xs">
+            <i data-lucide="calculator" class="w-4 h-4 text-apricot-light"></i>
+            <span>Calculators</span>
+        </a>
+        <a href="#book" data-calendar-cta class="flex-1 inline-flex items-center justify-center gap-1.5 bg-tangerine text-white font-extrabold py-3 rounded-full text-xs">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Live Calendar</span>
+        </a>
+    </div>
+
+    <script>
+        // =====================================================
+        // SINGLE CALENDLY BOOKING URL CONFIG
+        // Paste your live Calendly link here once ready, e.g.:
+        // const CALENDLY_BOOKING_URL = 'https://calendly.com/your-agency/15min';
+        // =====================================================
+        const CALENDLY_BOOKING_URL = '';
+
+        function initCalendarCTAs() {
+            const cleanUrl = (CALENDLY_BOOKING_URL || '').trim();
+            const isValid = /^https?:\/\//i.test(cleanUrl);
+            const ctas = document.querySelectorAll('[data-calendar-cta]');
+
+            ctas.forEach((el) => {
+                if (isValid) {
+                    el.setAttribute('href', cleanUrl);
+                    el.setAttribute('target', '_blank');
+                    el.setAttribute('rel', 'noopener noreferrer');
+                } else {
+                    el.setAttribute('href', '#book');
+                    el.removeAttribute('target');
+                    el.removeAttribute('rel');
+                    el.addEventListener('click', (e) => {
+                        const notice</pre>
+        </body>
+    </html>
