@@ -3,915 +3,572 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PAGECRAFT STUDIO — Ghostwriting, Publishing, Audiobooks &amp; Animated Books</title>
-  <meta name="description" content="Full-service ghostwriting, publishing, proofreading, author representation, book trailers, children's animated books, audiobooks, and book series." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#F6EFE5" />
+  <title>HK Media — Real Estate Property Cards &amp; Growth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ffffff;
-      --surface: #fffbf7;
-      --surface-2: #fff4ea;
-      --dark: #111111;
-      --dark-2: #1c1c1c;
-      --ink: #111111;
-      --muted: #52525b;
-      --line: #e5e7eb;
-      --orange: #ea580c;
-      --orange-bright: #f97316;
-      --orange-soft: #ffedd5;
-      --radius: 12px;
-      --container: 1140px;
+      --bg: #0D0709;
+      --surface: #150C10;
+      --surface-2: #1D1016;
+      --burgundy: #5E0C1E;
+      --burgundy-deep: #340510;
+      --gold: #D4AF37;
+      --gold-soft: #F3D982;
+      --ink: #FAF5F7;
+      --muted: #B9A7AF;
+      --line: rgba(212, 175, 55, 0.22);
+      --line-strong: rgba(212, 175, 55, 0.62);
+      --bar-bg: #F6EFE5;
+      --wa: #25D366;
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      scroll-behavior: smooth;
+      background:
+        radial-gradient(ellipse 90% 26% at 50% 0%, rgba(112, 14, 36, 0.56) 0%, rgba(52, 5, 16, 0.22) 48%, var(--bg) 82%),
+        var(--bg);
       color: var(--ink);
-      background: var(--bg);
-      line-height: 1.55;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-variant-numeric: tabular-nums;
+      overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    h1, h2, h3, h4, .brand {
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      margin: 0;
-      letter-spacing: -0.02em;
-    }
-    p { margin: 0; }
-    a { color: inherit; text-decoration: none; }
-    button, input, select, textarea { font: inherit; }
 
-    .container {
-      width: 100%;
-      max-width: var(--container);
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Header */
-    .site-header {
+    /* Clean single-row sticky header (zero mobile wrap/gap) */
+    .topbar {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(17, 17, 17, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      color: #ffffff;
+      width: 100%;
+      background: rgba(246, 239, 229, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(74, 18, 28, 0.16);
     }
-    .nav-inner {
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      min-height: 64px;
+      gap: 10px;
     }
     .brand {
-      font-size: 15px;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      flex-shrink: 0;
     }
-    .brand span { color: var(--orange-bright); font-weight: 600; letter-spacing: 0.2em; margin-left: 6px; }
+    .brand img {
+      height: 30px;
+      width: auto;
+      max-width: 145px;
+      object-fit: contain;
+      display: block;
+    }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
-      font-size: 14px;
-      color: #d4d4d8;
+      gap: 14px;
+      overflow-x: auto;
+      scrollbar-width: none;
     }
-    .nav-links a:hover { color: #ffffff; }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 9px;
-      border: 1px solid transparent;
-      font-weight: 600;
-      font-size: 14px;
-      cursor: pointer;
-      transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      text-decoration: none;
+      color: #2B0B13;
+      font-size: 12.5px;
+      font-weight: 700;
       white-space: nowrap;
     }
-    .btn-primary {
-      background: var(--orange);
-      color: #ffffff;
+    .nav-cta {
+      background: var(--burgundy);
+      color: #FAF5F7 !important;
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 12px !important;
     }
-    .btn-primary:hover { background: #c2410c; }
-    .btn-secondary {
-      background: #ffffff;
-      color: var(--dark);
-      border-color: var(--line);
+    @media (max-width: 520px) {
+      .nav-links a:not(.nav-cta) { display: none; }
     }
-    .btn-secondary:hover { border-color: var(--orange-bright); background: var(--surface); }
-    .btn-ghost-dark {
-      background: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-      border-color: rgba(255, 255, 255, 0.18);
-    }
-    .btn-ghost-dark:hover { background: rgba(255, 255, 255, 0.14); }
-    .btn-sm { padding: 8px 14px; font-size: 13px; }
 
-    /* Hero */
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
+
     .hero {
-      background: var(--dark);
-      color: #ffffff;
-      padding: 56px 0 48px;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(94, 12, 30, 0.42) 0%, rgba(21, 12, 16, 0.94) 60%, var(--surface) 100%);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 40px 20px 30px;
+      margin-bottom: 40px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 32px;
-      align-items: center;
-    }
-    .eyebrow {
+    .kicker {
       display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #fdba74;
-      background: rgba(249, 115, 22, 0.14);
-      border: 1px solid rgba(249, 115, 22, 0.35);
-      padding: 5px 10px;
+      border: 1px solid var(--line-strong);
+      background: rgba(13, 7, 9, 0.72);
+      color: var(--gold-soft);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      padding: 5px 13px;
       border-radius: 999px;
       margin-bottom: 14px;
     }
     .hero h1 {
-      font-size: clamp(30px, 4.4vw, 48px);
-      line-height: 1.1;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(26px, 4.4vw, 44px);
       font-weight: 800;
-      margin-bottom: 14px;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      max-width: 760px;
+      margin: 0 auto 12px;
     }
-    .hero h1 em { font-style: normal; color: var(--orange-bright); }
-    .hero-sub {
-      color: #d4d4d8;
-      font-size: 16px;
-      max-width: 58ch;
-      margin-bottom: 22px;
-    }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-    .trust-strip {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-      padding-top: 18px;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-    }
-    .trust-item strong { display: block; font-size: 16px; color: #ffffff; }
-    .trust-item span { font-size: 12px; color: #a1a1aa; }
-    .hero-card {
-      background: var(--dark-2);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-    .hero-card h2 { font-size: 18px; margin-bottom: 8px; }
-    .hero-card p { font-size: 13px; color: #d4d4d8; margin-bottom: 14px; }
-    .mini-list { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 8px; font-size: 13px; color: #e4e4e7; }
-    .mini-list li::before { content: "•"; color: var(--orange-bright); margin-right: 8px; font-weight: 700; }
-
-    /* Sections */
-    section { padding: 56px 0; }
-    section.alt { background: var(--surface); border-top: 1px solid #ffedd5; border-bottom: 1px solid #ffedd5; }
-    section.dark-band { background: var(--dark); color: #ffffff; }
-    .section-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 26px;
-    }
-    .section-head h2 { font-size: clamp(24px, 3.2vw, 34px); font-weight: 800; }
-    .section-head p { color: var(--muted); max-width: 54ch; font-size: 15px; }
-    .dark-band .section-head p { color: #d4d4d8; }
-
-    /* Services Grid */
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 12px;
-    }
-    .service-card {
-      text-align: left;
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 16px;
-      cursor: pointer;
-      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
-    }
-    .service-card:hover { border-color: var(--orange-bright); transform: translateY(-2px); }
-    .service-card.is-selected {
-      border-color: var(--orange);
-      background: var(--surface-2);
-      box-shadow: 0 0 0 2px rgba(234, 88, 12, 0.16);
-    }
-    .service-num { font-size: 11px; font-weight: 700; color: var(--orange); margin-bottom: 6px; }
-    .service-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
-    .service-card p { font-size: 13px; color: var(--muted); }
-
-    /* Calculators */
-    .calc-shell {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-    .calc-tabs {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      background: var(--surface-2);
-      border-bottom: 1px solid #fed7aa;
-    }
-    .calc-tab {
-      padding: 14px 18px;
-      border: 0;
-      background: transparent;
-      font-weight: 700;
-      font-size: 14px;
+    .hero p {
       color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+      max-width: 580px;
+      margin: 0 auto 22px;
+    }
+    .hero-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .btn-wa {
+      background: var(--wa);
+      color: #092012;
+      text-decoration: none;
+      border-radius: 11px;
+      padding: 12px 20px;
+      font-size: 13.5px;
+      font-weight: 800;
+      border: none;
       cursor: pointer;
-      border-bottom: 3px solid transparent;
+      display: inline-block;
     }
-    .calc-tab.is-active {
-      background: #ffffff;
-      color: var(--dark);
-      border-bottom-color: var(--orange);
-    }
-    .calc-panel { display: none; padding: 24px; }
-    .calc-panel.is-active { display: block; }
-    .calc-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 24px;
-      align-items: start;
-    }
-    .field { margin-bottom: 14px; }
-    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
-    .field input[type="text"],
-    .field input[type="email"],
-    .field input[type="number"],
-    .field select,
-    .field textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #d4d4d8;
-      border-radius: 8px;
-      background: #ffffff;
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.03);
       color: var(--ink);
+      border: 1px solid var(--line-strong);
+      text-decoration: none;
+      border-radius: 11px;
+      padding: 12px 20px;
+      font-size: 13.5px;
+      font-weight: 700;
+      display: inline-block;
     }
-    .field input[type="range"] { width: 100%; accent-color: var(--orange); }
-    .addons-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+    .markets {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
       gap: 8px;
+      font-size: 12px;
+      color: var(--gold-soft);
     }
-    .addon-check {
+    .markets span {
+      background: rgba(13, 7, 9, 0.65);
+      border: 1px solid var(--line);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    section { scroll-margin-top: 72px; margin-bottom: 44px; }
+    .sec-title { text-align: center; margin-bottom: 24px; }
+    .sec-title h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(23px, 3vw, 32px);
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+    .sec-title p { color: var(--muted); font-size: 13.5px; max-width: 580px; margin: 0 auto; line-height: 1.6; }
+
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: stretch; }
+    @media (min-width: 920px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+
+    .card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, var(--surface) 32%, var(--bg) 100%);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .card.featured {
+      border-color: var(--line-strong);
+      background: linear-gradient(180deg, rgba(94, 12, 30, 0.34) 0%, var(--surface-2) 38%, var(--bg) 100%);
+    }
+    .badge {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #C89D28, var(--gold-soft));
+      color: #14090D;
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .kicker-sm { font-size: 10px; font-weight: 800; letter-spacing: 1.1px; color: var(--gold-soft); margin-bottom: 6px; }
+    .card h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 19px; font-weight: 800; color: #FFFFFF; margin-bottom: 6px; }
+    .price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+    .price { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 32px; font-weight: 800; color: var(--gold-soft); }
+    .price-tag { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .card-sub { font-size: 12.8px; color: var(--muted); line-height: 1.55; margin-bottom: 14px; }
+
+    .feats { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 12.8px; color: var(--ink); margin-bottom: 14px; }
+    .feats li::before { content: "✓ "; color: var(--gold-soft); font-weight: 800; }
+
+    .addons { display: flex; flex-direction: column; gap: 7px; margin-bottom: 12px; }
+    .addon {
       display: flex;
       align-items: center;
-      gap: 8px;
-      padding: 9px 11px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      font-size: 13px;
-      cursor: pointer;
-      background: var(--surface);
-    }
-    .addon-check input { accent-color: var(--orange); }
-    .result-box {
-      background: var(--dark);
-      color: #ffffff;
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-    .result-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: #fdba74; font-weight: 700; }
-    .result-value { font-size: 32px; font-weight: 800; margin: 6px 0; font-family: "Plus Jakarta Sans", sans-serif; }
-    .result-meta { font-size: 13px; color: #d4d4d8; margin-bottom: 16px; }
-
-    /* Lead Magnet */
-    .magnet-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
-      align-items: center;
-    }
-    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-    .pill {
-      font-size: 12px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #fed7aa;
-    }
-    .magnet-card {
-      background: #ffffff;
-      color: var(--ink);
-      border-radius: var(--radius);
-      padding: 22px;
-      display: grid;
-      gap: 12px;
-    }
-    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
-
-    /* Testimonials */
-    .reviews-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-    }
-    .review-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 20px;
-      display: grid;
+      justify-content: space-between;
       gap: 10px;
-    }
-    .stars { color: var(--orange); font-size: 14px; letter-spacing: 1px; }
-    .review-card p { font-size: 14px; color: #27272a; }
-    .review-author { font-size: 13px; font-weight: 700; }
-    .review-role { font-size: 12px; color: var(--muted); }
-
-    /* FAQ & Booking */
-    .split-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      align-items: start;
-    }
-    .faq-list { display: grid; gap: 10px; }
-    details.faq-item {
-      background: #ffffff;
+      background: rgba(13, 7, 9, 0.65);
       border: 1px solid var(--line);
       border-radius: 10px;
-      padding: 14px 16px;
-    }
-    details.faq-item summary {
-      font-weight: 700;
-      font-size: 14px;
+      padding: 9px 11px;
+      font-size: 12.2px;
       cursor: pointer;
-      list-style: none;
     }
-    details.faq-item p { margin-top: 8px; font-size: 13px; color: var(--muted); }
-    .form-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-    .status-msg {
-      margin-top: 10px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--orange);
-      min-height: 18px;
-    }
+    .addon label { display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 600; }
+    .addon input { accent-color: var(--gold); width: 15px; height: 15px; cursor: pointer; }
+    .addon span { color: var(--gold-soft); font-weight: 700; white-space: nowrap; font-size: 11.5px; }
 
-    /* Footer & Sticky Mobile CTA */
-    footer {
-      background: var(--dark);
-      color: #a1a1aa;
-      padding: 28px 0;
-      font-size: 13px;
-    }
-    .footer-inner {
+    .total-bar {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid var(--line-strong);
+      border-radius: 11px;
+      padding: 11px 12px;
+      font-size: 12.5px;
     }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
-    .footer-links a:hover { color: #ffffff; }
-    .sticky-mobile {
-      display: none;
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 45;
-      background: var(--dark);
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 10px 14px;
-      gap: 10px;
-    }
+    .total-bar strong { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; color: var(--gold-soft); }
 
-    /* Modal */
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 60;
-      background: rgba(0, 0, 0, 0.65);
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
+    .btn-card {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: linear-gradient(180deg, var(--burgundy) 0%, var(--burgundy-deep) 100%);
+      color: var(--gold-soft);
+      border: 1px solid var(--line-strong);
+      border-radius: 11px;
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 800;
     }
-    .modal-backdrop.is-open { display: flex; }
-    .modal-box {
+    .btn-card.wa { background: var(--wa); color: #092012; border-color: transparent; }
+
+    .steps { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 820px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px 18px;
+    }
+    .step-num {
+      width: 26px; height: 26px; border-radius: 8px;
+      background: rgba(212, 175, 55, 0.14); color: var(--gold-soft);
+      border: 1px solid var(--line-strong); display: grid; place-items: center;
+      font-size: 12px; font-weight: 800; margin-bottom: 10px;
+    }
+    .step h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; color: #FFFFFF; margin-bottom: 5px; }
+    .step p { font-size: 12.8px; color: var(--muted); line-height: 1.55; }
+
+    .booking {
+      max-width: 780px;
+      margin: 0 auto 36px;
+      background: linear-gradient(180deg, rgba(94, 12, 30, 0.34) 0%, var(--surface) 100%);
+      border: 1px solid var(--line-strong);
+      border-radius: 22px;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    .booking h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 23px; color: #FFFFFF; margin-bottom: 6px; }
+    .booking p { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 12px; }
+    @media (min-width: 600px) { .form-grid { grid-template-columns: 1fr 1fr; } }
+    .form-grid input, .form-grid select {
       width: 100%;
-      max-width: 680px;
-      max-height: 85vh;
-      overflow-y: auto;
-      background: #ffffff;
+      background: rgba(13, 7, 9, 0.85);
       color: var(--ink);
-      border-radius: var(--radius);
-      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 12px 13px;
+      font-size: 13px;
+      font-family: 'Inter', sans-serif;
     }
-    .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
-    .modal-body h4 { margin: 14px 0 6px; font-size: 15px; color: var(--orange); }
-    .modal-body ul { margin: 0; padding-left: 18px; font-size: 14px; color: #27272a; display: grid; gap: 5px; }
+    .form-grid input:focus, .form-grid select:focus { outline: none; border-color: var(--gold-soft); }
 
-    @media (max-width: 980px) {
-      .hero-grid, .calc-grid, .magnet-grid, .split-grid, .reviews-grid { grid-template-columns: 1fr; }
-      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .nav-links { display: none; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
     }
-    @media (max-width: 640px) {
-      body { padding-bottom: 66px; }
-      .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .addons-grid { grid-template-columns: 1fr; }
-      .sticky-mobile { display: grid; grid-template-columns: 1fr 1fr; }
-    }
+    footer strong { color: var(--gold-soft); }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">PAGECRAFT<span>STUDIO</span></a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#services">Services</a>
-        <a href="#calculators">Calculators</a>
-        <a href="#blueprint">45-Day Blueprint</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <img src="./logo.png" alt="HK Media" />
+      </a>
+      <nav class="nav-links">
+        <a href="#pricing">Packages</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#book" class="nav-cta">Start on WhatsApp</a>
       </nav>
-      <a href="#book" class="btn btn-primary btn-sm js-calendar-cta">Live Calendar</a>
     </div>
   </header>
 
-  <main id="top">
+  <main class="wrap">
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">Full-Service Author &amp; Publishing Agency</span>
-          <h1>Turn Your Book Idea Into a <em>Published</em> Brand.</h1>
-          <p class="hero-sub">
-            Ghostwriting, publishing, proofreading, author representation, social media pages, book trailers, children's animated books, audiobooks, and multi-book series—built for call bookings.
-          </p>
-          <div class="hero-actions">
-            <a href="#book" class="btn btn-primary js-calendar-cta">Live Calendar</a>
-            <a href="#quote-form" class="btn btn-ghost-dark">Request Custom Quote</a>
-          </div>
-          <div class="trust-strip">
-            <div class="trust-item"><strong>79+</strong><span>Authors Supported</span></div>
-            <div class="trust-item"><strong>4.9 / 5</strong><span>Client Rating</span></div>
-            <div class="trust-item"><strong>100%</strong><span>Ownership &amp; NDA</span></div>
-            <div class="trust-item"><strong>Global</strong><span>KDP &amp; Audio Reach</span></div>
-          </div>
-        </div>
-        <aside class="hero-card">
-          <h2>How Strategy Calls Work</h2>
-          <p>Pick any service below to pre-fill your quote form, check an estimate in the calculator, or open the Live Calendar.</p>
-          <ul class="mini-list">
-            <li>Scope review across manuscript, design &amp; media</li>
-            <li>Clear milestone plan &amp; timeline estimate</li>
-            <li>Direct Q&amp;A with zero obligation</li>
-          </ul>
-          <a href="#book" class="btn btn-primary js-calendar-cta" style="width:100%;">Open Live Calendar</a>
-        </aside>
+      <div class="kicker">PROPERTY CARDS &amp; BUYER FUNNELS</div>
+      <h1>One Property Link That Books Viewings — No Scattered PDFs.</h1>
+      <p>Start with a $37 mobile property card, or launch a focused $499 or $1,199 acquisition setup tailored to your brokerage.</p>
+      <div class="hero-btns">
+        <a class="btn-wa" href="https://wa.me/923132532407?text=Hi%20HK%20Media%2C%20I%20would%20like%20to%20see%20a%20live%20property%20card%20demo." target="_blank" rel="noopener">Get Live Demo on WhatsApp</a>
+        <a class="btn-ghost" href="#pricing">Compare 3 Tiers</a>
+      </div>
+      <div class="markets">
+        <span>USD • US Markets</span>
+        <span>GBP • UK Markets</span>
+        <span>AED • UAE Markets</span>
       </div>
     </section>
 
-    <section id="services">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow" style="color:#c2410c;background:#ffedd5;border-color:#fdba74;">10 Core Services</span>
-            <h2>Click Any Service to Select It</h2>
-          </div>
-          <p>Every card syncs directly with your quote form so prospects can request exact deliverables in one click.</p>
-        </div>
-        <div class="services-grid" id="servicesGrid"></div>
+    <section id="pricing">
+      <div class="sec-title">
+        <h2>Simple Pricing, Optional Add-Ons</h2>
+        <p>Pick your core tier and check only the add-ons you want.</p>
       </div>
-    </section>
 
-    <section id="calculators" class="alt">
-      <div class="container">
-        <div class="section-head">
+      <div class="grid-3">
+        <!-- TIER 1: $37 -->
+        <article class="card">
           <div>
-            <span class="eyebrow" style="color:#c2410c;background:#ffedd5;border-color:#fdba74;">Interactive Estimators</span>
-            <h2>Starter Estimate &amp; KDP Royalty Calculators</h2>
-          </div>
-          <p>Tab 1 gives a welcoming starter estimate for scoping; Tab 2 models author KDP royalty earnings.</p>
-        </div>
-
-        <div class="calc-shell">
-          <div class="calc-tabs" role="tablist">
-            <button type="button" class="calc-tab is-active" data-tab="costPanel" role="tab" aria-selected="true">1. Starter Cost &amp; Timeline</button>
-            <button type="button" class="calc-tab" data-tab="royaltyPanel" role="tab" aria-selected="false">2. Amazon KDP Royalty Estimator</button>
-          </div>
-
-          <div class="calc-panel is-active" id="costPanel">
-            <div class="calc-grid">
-              <div>
-                <div class="field">
-                  <label for="calcTrack">Primary Track</label>
-                  <select id="calcTrack">
-                    <option value="audit" data-base="299" data-weeks="2">Proofreading, Formatting &amp; KDP Setup</option>
-                    <option value="profile" data-base="399" data-weeks="3">Author Profile, Online Presence &amp; Social Pages</option>
-                    <option value="animated" data-base="549" data-weeks="5">Children's Animated Book &amp; Trailer</option>
-                    <option value="ghost" data-base="799" data-weeks="8">Ghostwriting &amp; Book Series Architecture</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="wordSlider">Estimated Word Count: <strong id="wordLabel">25,000 words</strong></label>
-                  <input id="wordSlider" type="range" min="5000" max="90000" step="5000" value="25000" />
-                </div>
-                <div class="field">
-                  <label>Optional Add-Ons</label>
-                  <div class="addons-grid">
-                    <label class="addon-check"><input type="checkbox" class="addon" value="120" data-label="Book Trailer" /> Book Trailer</label>
-                    <label class="addon-check"><input type="checkbox" class="addon" value="180" data-label="Audiobook Production" /> Audiobook Production</label>
-                    <label class="addon-check"><input type="checkbox" class="addon" value="140" data-label="Author Representation Kit" /> Author Representation</label>
-                    <label class="addon-check"><input type="checkbox" class="addon" value="110" data-label="Social Media Launch Pack" /> Social Media Pack</label>
-                  </div>
-                </div>
+            <div class="kicker-sm">STARTER CARD</div>
+            <h3>Digital Property Card</h3>
+            <div class="price-row">
+              <div class="price" id="p37Total">$37</div>
+              <span class="price-tag">one-time</span>
+            </div>
+            <p class="card-sub">Clean mobile link for agents sharing listings, specs, and direct desk contacts.</p>
+            <ul class="feats">
+              <li>USD / GBP / AED currency toggle</li>
+              <li>Mortgage &amp; payment estimator</li>
+              <li>1-tap vCard, brochure &amp; WhatsApp</li>
+            </ul>
+            <div class="addons">
+              <div class="addon">
+                <label><input type="checkbox" class="addon-37" data-add="18" onchange="calcTiers()" />Custom Domain Setup</label>
+                <span>+$18</span>
               </div>
-              <div class="result-box">
-                <div class="result-kicker">Indicative Starter Range</div>
-                <div class="result-value" id="costOutput">$349 – $469</div>
-                <div class="result-meta" id="timelineOutput">Estimated turnaround: ~3–4 weeks (final scope confirmed on call).</div>
-                <div class="btn-row">
-                  <a href="#book" class="btn btn-primary js-calendar-cta">Live Calendar</a>
-                  <a href="#quote-form" class="btn btn-ghost-dark" id="applyEstimateBtn">Send to Quote Form</a>
-                </div>
+              <div class="addon">
+                <label><input type="checkbox" class="addon-37" data-add="12" onchange="calcTiers()" />Extra 5 Listings Pack</label>
+                <span>+$12</span>
               </div>
             </div>
-          </div>
-
-          <div class="calc-panel" id="royaltyPanel">
-            <div class="calc-grid">
-              <div>
-                <div class="field">
-                  <label for="bookPrice">List Price (USD): <strong id="priceLabel">$14.99</strong></label>
-                  <input id="bookPrice" type="range" min="2.99" max="29.99" step="1" value="14.99" />
-                </div>
-                <div class="field">
-                  <label for="monthlyCopies">Estimated Monthly Copies Sold: <strong id="copiesLabel">250 copies</strong></label>
-                  <input id="monthlyCopies" type="range" min="25" max="3000" step="25" value="250" />
-                </div>
-                <div class="field">
-                  <label for="royaltyRate">Royalty Tier</label>
-                  <select id="royaltyRate">
-                    <option value="0.70" selected>70% eBook / Qualifying Tier</option>
-                    <option value="0.60">60% Paperback Print Estimate</option>
-                    <option value="0.40">40% Audiobook Distribution Estimate</option>
-                  </select>
-                </div>
-              </div>
-              <div class="result-box">
-                <div class="result-kicker">Projected Author Royalties</div>
-                <div class="result-value" id="monthlyRoyalty">$2,623 / mo</div>
-                <div class="result-meta" id="annualRoyalty">Annualized estimate: $31,479 / yr (illustrative projection).</div>
-                <a href="#book" class="btn btn-primary js-calendar-cta">Live Calendar</a>
-              </div>
+            <div class="total-bar">
+              <span>Configured Total</span>
+              <strong id="t37Badge">$37</strong>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
+          <a class="btn-card" id="btn37" href="https://wa.me/923132532407" target="_blank" rel="noopener">Order $37 Card</a>
+        </article>
 
-    <section id="blueprint" class="dark-band">
-      <div class="container magnet-grid">
-        <div>
-          <span class="eyebrow">Free Lead Magnet</span>
-          <h2>The 45-Day Author Launch &amp; Bestseller Blueprint</h2>
-          <p style="color:#d4d4d8;margin-top:10px;">
-            A fast 45-day sprint covering manuscript readiness, KDP keywords, blurb structure, ARC outreach, and launch sequencing.
-          </p>
-          <div class="pill-row">
-            <span class="pill">45-Day Sprint</span>
-            <span class="pill">KDP Keyword Formula</span>
-            <span class="pill">Blurb Framework</span>
-            <span class="pill">ARC Launch Checklist</span>
-          </div>
-        </div>
-        <form class="magnet-card" id="magnetForm">
-          <h3>Get Instant Blueprint Access</h3>
-          <div class="field" style="margin-bottom:0;">
-            <label for="magnetName">Your Name</label>
-            <input id="magnetName" type="text" placeholder="Ayesha Khan" required />
-          </div>
-          <div class="field" style="margin-bottom:0;">
-            <label for="magnetEmail">Email Address</label>
-            <input id="magnetEmail" type="email" placeholder="author@domain.com" required />
-          </div>
-          <div class="btn-row">
-            <button type="submit" class="btn btn-primary">Download Blueprint</button>
-            <button type="button" class="btn btn-secondary" id="previewBlueprintBtn">Preview Blueprint</button>
-          </div>
-          <div class="status-msg" id="magnetStatus"></div>
-        </form>
-      </div>
-    </section>
-
-    <section id="reviews">
-      <div class="container">
-        <div class="section-head">
+        <!-- TIER 2: $499 -->
+        <article class="card featured">
+          <div class="badge">MOST POPULAR</div>
           <div>
-            <span class="eyebrow" style="color:#c2410c;background:#ffedd5;border-color:#fdba74;">Testimonials</span>
-            <h2>Trusted by Authors &amp; Creators</h2>
-          </div>
-          <p>Sample client feedback highlighting clarity, pacing, and launch support.</p>
-        </div>
-        <div class="reviews-grid">
-          <article class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>"Turned our rough series outline into a cohesive manuscript and matching audiobook without dragging timelines."</p>
-            <div class="review-author">Daniel Brooks</div>
-            <div class="review-role">Sci-Fi Trilogy Author</div>
-          </article>
-          <article class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>"The animated children's book preview and trailer gave our launch campaign immediate credibility."</p>
-            <div class="review-author">Hannah Patel</div>
-            <div class="review-role">Picture Book Creator</div>
-          </article>
-          <article class="review-card">
-            <div class="stars">★★★★★</div>
-            <p>"Proofreading, author profile setup, and KDP formatting were handled cleanly ahead of our release week."</p>
-            <div class="review-author">Omar Farooq</div>
-            <div class="review-role">Non-Fiction Founder</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="alt">
-      <div class="container split-grid">
-        <div>
-          <div class="section-head" style="margin-bottom:16px;">
-            <div>
-              <span class="eyebrow" style="color:#c2410c;background:#ffedd5;border-color:#fdba74;">FAQ</span>
-              <h2>Ownership, NDA &amp; Booking</h2>
+            <div class="kicker-sm">LAUNCH BUNDLE</div>
+            <h3>Lead-Gen Launch Setup</h3>
+            <div class="price-row">
+              <div class="price" id="p499Total">$499</div>
+              <span class="price-tag">one-time setup</span>
+            </div>
+            <p class="card-sub">Branded property card plus campaign wiring to capture buyer inquiries fast.</p>
+            <ul class="feats">
+              <li>Pro Property Card (up to 10 listings)</li>
+              <li>Meta &amp; LinkedIn lead-gen setup</li>
+              <li>WhatsApp &amp; calendar routing</li>
+            </ul>
+            <div class="addons">
+              <div class="addon">
+                <label><input type="checkbox" class="addon-499" data-add="120" checked onchange="calcTiers()" />Short-Form Promo Reels (3)</label>
+                <span>+$120</span>
+              </div>
+              <div class="addon">
+                <label><input type="checkbox" class="addon-499" data-add="90" onchange="calcTiers()" />CRM Sheet &amp; Lead Tags</label>
+                <span>+$90</span>
+              </div>
+              <div class="addon">
+                <label><input type="checkbox" class="addon-499" data-add="110" onchange="calcTiers()" />Follow-Up Email Sequence</label>
+                <span>+$110</span>
+              </div>
+            </div>
+            <div class="total-bar">
+              <span>Configured Total</span>
+              <strong id="t499Badge">$619</strong>
             </div>
           </div>
-          <div class="faq-list">
-            <details class="faq-item" open>
-              <summary>Do I keep 100% rights and royalties?</summary>
-              <p>Yes. Clients retain full intellectual property ownership and publishing royalties on completed work.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Can we sign an NDA before sharing manuscripts?</summary>
-              <p>Yes. Mention NDA requirements in the quote form or during your Live Calendar call.</p>
-            </details>
-            <details class="faq-item">
-              <summary>How do I connect my real Calendly link?</summary>
-              <p>Update the single <code>CALENDLY_BOOKING_URL</code> constant inside the script tag at the bottom of this file.</p>
-            </details>
-          </div>
-        </div>
+          <a class="btn-card wa" id="btn499" href="https://wa.me/923132532407" target="_blank" rel="noopener">Launch $499 Bundle</a>
+        </article>
 
-        <form class="form-card" id="quote-form">
-          <h3 style="margin-bottom:12px;">Quick Project Brief &amp; Call Request</h3>
-          <div class="field">
-            <label for="leadName">Full Name</label>
-            <input id="leadName" type="text" placeholder="Your name" required />
+        <!-- TIER 3: $1,199 -->
+        <article class="card">
+          <div>
+            <div class="kicker-sm">FULL SYSTEM</div>
+            <h3>Brokerage Growth System</h3>
+            <div class="price-row">
+              <div class="price" id="p1199Total">$1,199</div>
+              <span class="price-tag">full build</span>
+            </div>
+            <p class="card-sub">Multi-agent cards, ad funnels, and automated booking built for active teams.</p>
+            <ul class="feats">
+              <li>Multi-agent cards &amp; desk routing</li>
+              <li>Paid ad funnels + retargeting setup</li>
+              <li>Automated viewing booking flow</li>
+            </ul>
+            <div class="addons">
+              <div class="addon">
+                <label><input type="checkbox" class="addon-1199" data-add="250" checked onchange="calcTiers()" />Creative Testing Pack (6 Ads)</label>
+                <span>+$250</span>
+              </div>
+              <div class="addon">
+                <label><input type="checkbox" class="addon-1199" data-add="180" onchange="calcTiers()" />Outbound Email Domain Setup</label>
+                <span>+$180</span>
+              </div>
+              <div class="addon">
+                <label><input type="checkbox" class="addon-1199" data-add="220" onchange="calcTiers()" />Priority 30-Day Optimization</label>
+                <span>+$220</span>
+              </div>
+            </div>
+            <div class="total-bar">
+              <span>Configured Total</span>
+              <strong id="t1199Badge">$1,449</strong>
+            </div>
           </div>
-          <div class="field">
-            <label for="leadEmail">Email or WhatsApp</label>
-            <input id="leadEmail" type="text" placeholder="name@email.com or +92..." required />
-          </div>
-          <div class="field">
-            <label for="leadService">Selected Service</label>
-            <select id="leadService"></select>
-          </div>
-          <div class="field">
-            <label for="leadNotes">Project Notes</label>
-            <textarea id="leadNotes" rows="3" placeholder="Genre, word count, target launch window..."></textarea>
-          </div>
-          <div class="btn-row">
-            <button type="submit" class="btn btn-primary">Save Brief</button>
-            <a href="#book" class="btn btn-secondary js-calendar-cta" id="book">Live Calendar</a>
-          </div>
-          <div class="status-msg" id="quoteStatus"></div>
-        </form>
+          <a class="btn-card" id="btn1199" href="https://wa.me/923132532407" target="_blank" rel="noopener">Start $1,199 System</a>
+        </article>
       </div>
     </section>
+
+    <section id="how-it-works">
+      <div class="sec-title">
+        <h2>How It Works</h2>
+        <p>Three clean steps from raw listings to booked calls.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Pick Tier &amp; Add-Ons</h3>
+          <p>Choose $37, $499, or $1,199 and check only the deliverables your team needs.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Brand &amp; Connect</h3>
+          <p>We wire your listings, currency math, desk routing, and inquiry tracking.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Share &amp; Convert</h3>
+          <p>Send one mobile link and route serious buyers straight to WhatsApp or calendar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="booking">
+      <h2>Lock Your Scope on WhatsApp</h2>
+      <p>Your selected tier and checked add-ons are sent automatically.</p>
+      <div class="form-grid">
+        <input id="leadName" type="text" placeholder="Your Name" />
+        <input id="leadBrokerage" type="text" placeholder="Brokerage / Developer Name" />
+        <select id="leadTier">
+          <option value="37">Digital Property Card ($37)</option>
+          <option value="499" selected>Lead-Gen Launch Setup ($499)</option>
+          <option value="1199">Brokerage Growth System ($1,199)</option>
+        </select>
+        <input id="leadMarket" type="text" placeholder="Primary Market (US / UK / UAE)" />
+      </div>
+      <button type="button" class="btn-wa" style="width:100%;" onclick="submitLead()">Continue on WhatsApp</button>
+    </section>
+
+    <footer>
+      © 2027 <strong>HK Media</strong> • Real Estate Property Cards &amp; Lead Funnels
+    </footer>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <div class="brand" style="color:#ffffff;">PAGECRAFT<span>STUDIO</span></div>
-      <div class="footer-links">
-        <a href="#services">Services</a>
-        <a href="#calculators">Calculators</a>
-        <a href="#blueprint">Blueprint</a>
-        <a href="#book" class="js-calendar-cta">Live Calendar</a>
-      </div>
-      <div>© 2026 PAGECRAFT STUDIO</div>
-    </div>
-  </footer>
-
-  <div class="sticky-mobile">
-    <a href="#calculators" class="btn btn-secondary btn-sm">Calculator</a>
-    <a href="#book" class="btn btn-primary btn-sm js-calendar-cta">Live Calendar</a>
-  </div>
-
-  <div class="modal-backdrop" id="blueprintModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-box">
-      <div class="modal-head">
-        <h3 id="modalTitle">45-Day Author Launch &amp; Bestseller Blueprint</h3>
-        <button type="button" class="btn btn-secondary btn-sm" id="closeModalBtn">Close</button>
-      </div>
-      <div class="modal-body">
-        <h4>Days 1–15: Positioning &amp; Manuscript Lock</h4>
-        <ul>
-          <li>Define reader promise, comp titles, and chapter/scene milestones.</li>
-          <li>Run structural &amp; line edits before cover lock.</li>
-        </ul>
-        <h4>Days 16–30: Production &amp; KDP Setup</h4>
-        <ul>
-          <li>Finalize interior formatting, cover typography, and 7 backend KDP keywords.</li>
-          <li>Prepare trailer hooks, sample chapters, and audiobook narration brief.</li>
-        </ul>
-        <h4>Days 31–45: ARC &amp; Launch Sprint</h4>
-        <ul>
-          <li>Coordinate advance reader copies, social proof assets, and launch-week promos.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
   <script>
-    // Replace this single URL with your live Calendly scheduling link.
-    const CALENDLY_BOOKING_URL = "#quote-form";
+    const WA_NUMBER = "923132532407";
+    const state = {
+      37: { base: 37, total: 37, label: "Digital Property Card", items: [] },
+      499: { base: 499, total: 499, label: "Lead-Gen Launch Setup", items: [] },
+      1199: { base: 1199, total: 1199, label: "Brokerage Growth System", items: [] }
+    };
 
-    document.querySelectorAll(".js-calendar-cta").forEach((el) => {
-      if (CALENDLY_BOOKING_URL && CALENDLY_BOOKING_URL !== "#quote-form") {
-        el.setAttribute("href", CALENDLY_BOOKING_URL);
-        el.setAttribute("target", "_blank");
-        el.setAttribute("rel", "noopener noreferrer");
-      }
-    });
-
-    const SERVICES = [
-      ["Ghostwriting", "Full manuscripts crafted in your voice."],
-      ["Publishing", "End-to-end KDP &amp; global distribution."],
-      ["Proofreading", "Grammar, consistency &amp; polish passes."],
-      ["Author Profile", "Bio positioning &amp; media kit copy."],
-      ["Online Representation", "Pitch decks &amp; brand positioning."],
-      ["Social Media Pages", "Launch calendars &amp; profile setup."],
-      ["Book Trailers", "Short promotional video teasers."],
-      ["Animated Books", "Illustrated children's motion books."],
-      ["Audiobooks", "Narration prep, mastering &amp; QC."],
-      ["Book Series", "Multi-book arcs &amp; bible planning."]
-    ];
-
-    const grid = document.getElementById("servicesGrid");
-    const select = document.getElementById("leadService");
-
-    SERVICES.forEach(([name, desc], idx) => {
-      const opt = document.createElement("option");
-      opt.value = name;
-      opt.textContent = name;
-      select.appendChild(opt);
-
-      const card = document.createElement("button");
-      card.type = "button";
-      card.className = "service-card" + (idx === 0 ? " is-selected" : "");
-      card.innerHTML = `<div class="service-num">0${idx + 1}</div><h3>${name}</h3><p>${desc}</p>`;
-      card.addEventListener("click", () => {
-        document.querySelectorAll(".service-card").forEach((c) => c.classList.remove("is-selected"));
-        card.classList.add("is-selected");
-        select.value = name;
-      });
-      grid.appendChild(card);
-    });
-
-    // Tabs
-    document.querySelectorAll(".calc-tab").forEach((tab) => {
-      tab.addEventListener("click", () => {
-        document.querySelectorAll(".calc-tab").forEach((t) => {
-          t.classList.remove("is-active");
-          t.setAttribute("aria-selected", "false");
-        });
-        document.querySelectorAll(".calc-panel").forEach((p) => p.classList.remove("is-active"));
-        tab.classList.add("is-active");
-        tab.setAttribute("aria-selected", "true");
-        document.getElementById(tab.dataset.tab).classList.add("is-active");
-      });
-    });
-
-    // Cost calculator
-    const trackEl = document.getElementById("calcTrack");
-    const wordSlider = document.getElementById("wordSlider");
-    const wordLabel = document.getElementById("wordLabel");
-    const costOutput = document.getElementById("costOutput");
-    const timelineOutput = document.getElementById("timelineOutput");
-
-    function updateCostCalc() {
-      const opt = trackEl.options[trackEl.selectedIndex];
-      const base = Number(opt.dataset.base || 299);
-      const weeks = Number(opt.dataset.weeks || 3);
-      const words = Number(wordSlider.value);
-      const wordAdder = Math.round((words / 10000) * 35);
-      let addonSum = 0;
-      document.querySelectorAll(".addon:checked").forEach((cb) => { addonSum += Number(cb.value); });
-
-      const low = base + wordAdder + addonSum;
-      const high = Math.round(low * 1.28);
-      wordLabel.textContent = `${words.toLocaleString()} words`;
-      costOutput.textContent = `$${low.toLocaleString()} – $${high.toLocaleString()}`;
-      timelineOutput.textContent = `Estimated turnaround: ~${weeks}–${weeks + 3} weeks (final scope confirmed on call).`;
+    function fmt(n) {
+      return "$" + n.toLocaleString("en-US");
     }
 
-    [trackEl, wordSlider, ...document.querySelectorAll(".addon")].forEach((el) => {
-      el.addEventListener("input", updateCostCalc);
-      el.addEventListener("change", updateCostCalc);
-    });
-    updateCostCalc();
+    function updateTier(tierKey, selector, badgeId, btnId) {
+      const base = state[tierKey].base;
+      let extra = 0;
+      const items = [];
+      document.querySelectorAll(selector).forEach((el) => {
+        if (el.checked) {
+          extra += Number(el.dataset.add || 0);
+          items.push(el.parentElement.textContent.trim());
+        }
+      });
+      const total = base + extra;
+      state[tierKey].total = total;
+      state[tierKey].items = items;
 
-    // Royalty calculator
-    const bookPrice = document.getElementById("bookPrice");
-    const monthlyCopies = document.getElementById("monthlyCopies");
-    const royaltyRate = document.getElementById("royaltyRate");
-
-    function updateRoyaltyCalc() {
-      const price = Number(bookPrice.value);
-      const copies = Number(monthlyCopies.value);
-      const rate = Number(royaltyRate.value);
-      const monthly = price * copies * rate;
-      const annual = monthly * 12;
-
-      document.getElementById("priceLabel").textContent = `$${price.toFixed(2)}`;
-      document.getElementById("copiesLabel").textContent = `${copies.toLocaleString()} copies`;
-      document.getElementById("monthlyRoyalty").textContent = `$${Math.round(monthly).toLocaleString()} / mo`;
-      document.getElementById("annualRoyalty").textContent = `Annualized estimate: $${Math.round(annual).toLocaleString()} / yr (illustrative projection).`;
+      document.getElementById(badgeId).textContent = fmt(total);
+      const msg = encodeURIComponent(
+        `Hi HK Media, I want ${state[tierKey].label} (Base ${fmt(base)}, Total ${fmt(total)}). Add-ons: ${items.join(", ") || "None"}.`
+      );
+      document.getElementById(btnId).href = `https://wa.me/${WA_NUMBER}?text=${msg}`;
     }
 
-    [bookPrice, monthlyCopies, royaltyRate].forEach((el) => {
-      el.addEventListener("input", updateRoyaltyCalc);
-      el.addEventListener("change", updateRoyaltyCalc);
-    });
-    updateRoyaltyCalc();
+    function calcTiers() {
+      updateTier(37, ".addon-37", "t37Badge", "btn37");
+      updateTier(499, ".addon-499", "t499Badge", "btn499");
+      updateTier(1199, ".addon-1199", "t1199Badge", "btn1199");
+    }
 
-    document.getElementById("applyEstimateBtn").addEventListener("click", () => {
-      const notes = document.getElementById("leadNotes");
-      notes.value = `Estimate: ${costOutput.textContent} | ${timelineOutput.textContent}`;
-    });
+    function submitLead() {
+      const name = document.getElementById("leadName").value.trim() || "Not provided";
+      const brokerage = document.getElementById("leadBrokerage").value.trim() || "Not provided";
+      const market = document.getElementById("leadMarket").value.trim() || "US / UK / UAE";
+      const tierKey = Number(document.getElementById("leadTier").value);
+      const info = state[tierKey];
+      const msg = encodeURIComponent(
+        `Hi HK Media,\nName: ${name}\nBrokerage: ${brokerage}\nMarket: ${market}\nTier: ${info.label} (${fmt(info.total)})\nAdd-ons: ${info.items.join(", ") || "None"}`
+      );
+      window.open(`https://wa.me/${WA_NUMBER}?text=${msg}`, "_blank", "noopener");
+    }
 
-    // Blueprint modal & download
-    const modal = document.getElementById("blueprintModal");
-    document.getElementById("previewBlueprintBtn").addEventListener("click", () => modal.classList.add("is-open"));
-    document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("is-open"));
-    modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("is-open"); });
-
-    document.getElementById("magnetForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = document.getElementById("magnetName").value.trim() || "Author";
-      const content = [
-        "PAGECRAFT STUDIO — 45-DAY AUTHOR LAUNCH & BESTSELLER BLUEPRINT",
-        `Prepared for: ${name}`,
-        "",
-        "Days 1-15: Positioning & Manuscript Lock",
-        "- Lock target audience, comp titles, and chapter milestones.",
-        "- Complete structural and line edits.",
-        "",
-        "Days 16-30: Production & KDP Setup",
-        "- Finalize formatting, cover design, and 7 KDP backend keywords.",
-        "- Prepare trailer hooks, sample chapters, and audio brief.",
-        "",
-        "Days 31-45: ARC & Launch Sprint",
-        "- Coordinate ARC readers, social proof, and launch-week outreach."
-      ].join("\n");
-
-      const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "45-Day-Author-Launch-Blueprint.txt";
-      a.click();
-      URL.revokeObjectURL(url);
-      document.getElementById("magnetStatus").textContent = "Blueprint downloaded. You can also preview it above.";
-    });
-
-    document.getElementById("quote-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      document.getElementById("quoteStatus").textContent =
-        `Brief saved for ${select.value}. Click "Live Calendar" to schedule your call.`;
-    });
+    calcTiers();
   </script>
 </body>
 </html>
