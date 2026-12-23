@@ -7,7 +7,7 @@
   <title>HK Media — Omnichannel Growth Systems for Real Estate Leaders</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700;800&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0D0709;
@@ -22,7 +22,7 @@
       --line: rgba(212, 175, 55, 0.22);
       --line-strong: rgba(212, 175, 55, 0.62);
       --bar-bg: #F6EFE5;
-      --wa: #25D366;
+      --cal-accent: #C89D28;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -39,7 +39,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Clean single-row header (zero wrap / zero black gap) */
     .topbar {
       position: sticky;
       top: 0;
@@ -61,38 +60,15 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
       text-decoration: none;
       flex-shrink: 0;
     }
-    .brand-mark {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: linear-gradient(145deg, #5E0C1E, #24040B);
-      border: 1px solid rgba(212, 175, 55, 0.65);
-      display: grid;
-      place-items: center;
-      color: var(--gold-soft);
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-weight: 800;
-      font-size: 16px;
-      letter-spacing: 0.5px;
-    }
-    .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
-    .brand-name {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: 1.2px;
-      color: #2A0810;
-    }
-    .brand-sub {
-      font-size: 8.5px;
-      font-weight: 700;
-      letter-spacing: 1.4px;
-      color: #6B3A46;
-      text-transform: uppercase;
+    .brand img {
+      height: 36px;
+      width: auto;
+      max-width: 190px;
+      object-fit: contain;
+      display: block;
     }
 
     .nav-links {
@@ -159,9 +135,9 @@
       margin: 0 auto 24px;
     }
     .hero-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 11px; margin-bottom: 24px; }
-    .btn-wa {
-      background: var(--wa);
-      color: #092012;
+    .btn-cal {
+      background: linear-gradient(90deg, var(--cal-accent), var(--gold-soft));
+      color: #14090D;
       text-decoration: none;
       border-radius: 11px;
       padding: 12px 22px;
@@ -299,7 +275,11 @@
       font-size: 13px;
       font-weight: 800;
     }
-    .btn-card.wa { background: var(--wa); color: #092012; border-color: transparent; }
+    .btn-card.featured-cta {
+      background: linear-gradient(90deg, var(--cal-accent), var(--gold-soft));
+      color: #14090D;
+      border-color: transparent;
+    }
 
     .steps { display: grid; grid-template-columns: 1fr; gap: 14px; }
     @media (min-width: 820px) { .steps { grid-template-columns: repeat(3, 1fr); } }
@@ -357,16 +337,12 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#">
-        <div class="brand-mark">HK</div>
-        <div class="brand-text">
-          <span class="brand-name">HK MEDIA</span>
-          <span class="brand-sub">Real Estate Growth</span>
-        </div>
+        <img src="./logo.png" alt="HK Media" />
       </a>
       <nav class="nav-links">
         <a href="#pricing">Architecture</a>
         <a href="#how-it-works">Rollout</a>
-        <a href="#book" class="nav-cta">Request Brief</a>
+        <a href="#book" class="nav-cta">Book Calendly</a>
       </nav>
     </div>
   </header>
@@ -377,7 +353,7 @@
       <h1>Omnichannel Growth Systems for Real Estate Leaders.</h1>
       <p>Outpace legacy brokerages with verified outbound investor pipelines, smart property deal rooms, paid acquisition funnels, and instant qualification wired directly to your desks.</p>
       <div class="hero-btns">
-        <a class="btn-wa" href="https://wa.me/923132532407?text=Hi%20HK%20Media%2C%20I%20would%20like%20a%20live%20walkthrough%20of%20your%20property%20card%20and%20outbound%20system." target="_blank" rel="noopener">Book Executive Walkthrough</a>
+        <a class="btn-cal" id="heroCalendlyBtn" href="https://calendly.com/" target="_blank" rel="noopener">Book Executive Walkthrough</a>
         <a class="btn-ghost" href="#pricing">Compare 3 Tiers</a>
       </div>
       <div class="markets">
@@ -407,7 +383,7 @@
             <ul class="feats">
               <li>USD / GBP / AED toggle + SqFt/Acres math</li>
               <li>Mortgage &amp; payment schedule estimator</li>
-              <li>1-tap vCard, brochure &amp; WhatsApp desk</li>
+              <li>1-tap vCard, brochure &amp; booking link</li>
               <li>Mobile-first shareable investor link</li>
             </ul>
             <div class="addon-head">Optional Add-Ons</div>
@@ -426,7 +402,7 @@
               <strong id="t37Badge">$37</strong>
             </div>
           </div>
-          <a class="btn-card" id="btn37" href="https://wa.me/923132532407" target="_blank" rel="noopener">Deploy $37 Card</a>
+          <a class="btn-card" id="btn37" href="https://calendly.com/" target="_blank" rel="noopener">Book $37 Card on Calendly</a>
         </article>
 
         <!-- TIER 2: $499 -->
@@ -444,7 +420,7 @@
               <li>Pro Property Card (up to 10 listings)</li>
               <li>Verified buyer &amp; investor outbound list (500)</li>
               <li>Meta &amp; LinkedIn high-intent ad funnels</li>
-              <li>Automated WhatsApp &amp; calendar qualification</li>
+              <li>Automated calendar qualification &amp; routing</li>
             </ul>
             <div class="addon-head">Optional Add-Ons</div>
             <div class="addons">
@@ -466,7 +442,7 @@
               <strong id="t499Badge">$639</strong>
             </div>
           </div>
-          <a class="btn-card wa" id="btn499" href="https://wa.me/923132532407" target="_blank" rel="noopener">Launch $499 System</a>
+          <a class="btn-card featured-cta" id="btn499" href="https://calendly.com/" target="_blank" rel="noopener">Book $499 System on Calendly</a>
         </article>
 
         <!-- TIER 3: $1,199 -->
@@ -505,7 +481,7 @@
               <strong id="t1199Badge">$1,459</strong>
             </div>
           </div>
-          <a class="btn-card" id="btn1199" href="https://wa.me/923132532407" target="_blank" rel="noopener">Build $1,199 Engine</a>
+          <a class="btn-card" id="btn1199" href="https://calendly.com/" target="_blank" rel="noopener">Book $1,199 Engine on Calendly</a>
         </article>
       </div>
     </section>
@@ -535,8 +511,8 @@
     </section>
 
     <section id="book" class="booking">
-      <h2>Lock Your Architecture Brief</h2>
-      <p>Your selected tier and checked add-ons transfer straight into WhatsApp.</p>
+      <h2>Book Your Executive Walkthrough</h2>
+      <p>Your selected tier and checked add-ons transfer straight into Calendly.</p>
       <div class="form-grid">
         <input id="leadName" type="text" placeholder="Principal / Managing Partner Name" />
         <input id="leadBrokerage" type="text" placeholder="Brokerage / Developer Entity" />
@@ -547,7 +523,7 @@
         </select>
         <input id="leadMarket" type="text" placeholder="Target Markets (US / UK / UAE)" />
       </div>
-      <button type="button" class="btn-wa" style="width:100%;" onclick="submitLead()">Continue on WhatsApp</button>
+      <button type="button" class="btn-cal" style="width:100%;" onclick="submitLead()">Continue to Calendly</button>
     </section>
 
     <footer>
@@ -556,7 +532,7 @@
   </main>
 
   <script>
-    const WA_NUMBER = "923132532407";
+    const CALENDLY_URL = "https://calendly.com/";
     const state = {
       37: { base: 37, total: 37, label: "Digital Property Card", items: [] },
       499: { base: 499, total: 499, label: "Omnichannel Launch Bundle", items: [] },
@@ -565,6 +541,14 @@
 
     function fmt(n) {
       return "$" + n.toLocaleString("en-US");
+    }
+
+    function buildCalendlyUrl(params) {
+      const url = new URL(CALENDLY_URL);
+      Object.entries(params).forEach(([k, v]) => {
+        if (v) url.searchParams.set(k, v);
+      });
+      return url.toString();
     }
 
     function updateTier(tierKey, selector, badgeId, btnId) {
@@ -582,28 +566,34 @@
       state[tierKey].items = items;
 
       document.getElementById(badgeId).textContent = fmt(total);
-      const msg = encodeURIComponent(
-        `Hi HK Media, I want ${state[tierKey].label} (Base ${fmt(base)}, Total ${fmt(total)}). Add-ons: ${items.join(", ") || "None"}.`
-      );
-      document.getElementById(btnId).href = `https://wa.me/${WA_NUMBER}?text=${msg}`;
+      document.getElementById(btnId).href = buildCalendlyUrl({
+        a1: `${state[tierKey].label} (${fmt(total)})`,
+        a2: items.join(", ") || "Base Only"
+      });
     }
 
     function calcTiers() {
       updateTier(37, ".addon-37", "t37Badge", "btn37");
       updateTier(499, ".addon-499", "t499Badge", "btn499");
       updateTier(1199, ".addon-1199", "t1199Badge", "btn1199");
+      document.getElementById("heroCalendlyBtn").href = buildCalendlyUrl({
+        a1: "Executive Walkthrough"
+      });
     }
 
     function submitLead() {
-      const name = document.getElementById("leadName").value.trim() || "Not provided";
-      const brokerage = document.getElementById("leadBrokerage").value.trim() || "Not provided";
+      const name = document.getElementById("leadName").value.trim();
+      const brokerage = document.getElementById("leadBrokerage").value.trim();
       const market = document.getElementById("leadMarket").value.trim() || "US / UK / UAE";
       const tierKey = Number(document.getElementById("leadTier").value);
       const info = state[tierKey];
-      const msg = encodeURIComponent(
-        `Hi HK Media,\nName: ${name}\nEntity: ${brokerage}\nMarkets: ${market}\nTier: ${info.label} (${fmt(info.total)})\nAdd-ons: ${info.items.join(", ") || "None"}`
-      );
-      window.open(`https://wa.me/${WA_NUMBER}?text=${msg}`, "_blank", "noopener");
+      const url = buildCalendlyUrl({
+        name: name || undefined,
+        a1: `${info.label} (${fmt(info.total)})`,
+        a2: `Entity: ${brokerage || "N/A"} | Markets: ${market}`,
+        a3: `Add-ons: ${info.items.join(", ") || "None"}`
+      });
+      window.open(url, "_blank", "noopener");
     }
 
     calcTiers();
