@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F6EFE5" />
-  <title>HK Media — Real Estate Property Cards &amp; Growth</title>
+  <title>HK Media — Omnichannel Growth Systems for Real Estate Leaders</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700;800&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0D0709;
@@ -30,7 +30,7 @@
       min-height: 100%;
       scroll-behavior: smooth;
       background:
-        radial-gradient(ellipse 90% 26% at 50% 0%, rgba(112, 14, 36, 0.56) 0%, rgba(52, 5, 16, 0.22) 48%, var(--bg) 82%),
+        radial-gradient(ellipse 90% 26% at 50% 0%, rgba(112, 14, 36, 0.58) 0%, rgba(52, 5, 16, 0.24) 48%, var(--bg) 82%),
         var(--bg);
       color: var(--ink);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -39,7 +39,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Clean single-row sticky header (zero mobile wrap/gap) */
+    /* Clean single-row header (zero wrap / zero black gap) */
     .topbar {
       position: sticky;
       top: 0;
@@ -50,36 +50,56 @@
       border-bottom: 1px solid rgba(74, 18, 28, 0.16);
     }
     .topbar-inner {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 10px 16px;
+      padding: 10px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       text-decoration: none;
       flex-shrink: 0;
     }
-    .brand img {
-      height: 30px;
-      width: auto;
-      max-width: 145px;
-      object-fit: contain;
-      display: block;
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(145deg, #5E0C1E, #24040B);
+      border: 1px solid rgba(212, 175, 55, 0.65);
+      display: grid;
+      place-items: center;
+      color: var(--gold-soft);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.5px;
     }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      color: #2A0810;
+    }
+    .brand-sub {
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      color: #6B3A46;
+      text-transform: uppercase;
+    }
+
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 14px;
-      overflow-x: auto;
-      scrollbar-width: none;
+      gap: 16px;
     }
-    .nav-links::-webkit-scrollbar { display: none; }
     .nav-links a {
       text-decoration: none;
       color: #2B0B13;
@@ -90,61 +110,61 @@
     .nav-cta {
       background: var(--burgundy);
       color: #FAF5F7 !important;
-      padding: 7px 12px;
+      padding: 8px 13px;
       border-radius: 9px;
       font-size: 12px !important;
     }
-    @media (max-width: 520px) {
+    @media (max-width: 620px) {
       .nav-links a:not(.nav-cta) { display: none; }
     }
 
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 26px 18px 64px; }
 
     .hero {
       text-align: center;
-      background: linear-gradient(180deg, rgba(94, 12, 30, 0.42) 0%, rgba(21, 12, 16, 0.94) 60%, var(--surface) 100%);
+      background: linear-gradient(180deg, rgba(94, 12, 30, 0.44) 0%, rgba(21, 12, 16, 0.94) 60%, var(--surface) 100%);
       border: 1px solid var(--line);
-      border-radius: 24px;
-      padding: 40px 20px 30px;
-      margin-bottom: 40px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      border-radius: 26px;
+      padding: 46px 24px 34px;
+      margin-bottom: 44px;
+      box-shadow: 0 26px 66px rgba(0, 0, 0, 0.48);
     }
     .kicker {
       display: inline-block;
       border: 1px solid var(--line-strong);
-      background: rgba(13, 7, 9, 0.72);
+      background: rgba(13, 7, 9, 0.75);
       color: var(--gold-soft);
       font-size: 10px;
       font-weight: 800;
-      letter-spacing: 1.3px;
-      padding: 5px 13px;
+      letter-spacing: 1.5px;
+      padding: 6px 15px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
     .hero h1 {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(26px, 4.4vw, 44px);
+      font-size: clamp(28px, 4.6vw, 48px);
       font-weight: 800;
-      line-height: 1.14;
-      letter-spacing: -0.02em;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
       color: #FFFFFF;
-      max-width: 760px;
-      margin: 0 auto 12px;
+      max-width: 860px;
+      margin: 0 auto 14px;
     }
     .hero p {
       color: var(--muted);
-      font-size: 14px;
-      line-height: 1.65;
-      max-width: 580px;
-      margin: 0 auto 22px;
+      font-size: 14.5px;
+      line-height: 1.68;
+      max-width: 680px;
+      margin: 0 auto 24px;
     }
-    .hero-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .hero-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 11px; margin-bottom: 24px; }
     .btn-wa {
       background: var(--wa);
       color: #092012;
       text-decoration: none;
       border-radius: 11px;
-      padding: 12px 20px;
+      padding: 12px 22px;
       font-size: 13.5px;
       font-weight: 800;
       border: none;
@@ -157,7 +177,7 @@
       border: 1px solid var(--line-strong);
       text-decoration: none;
       border-radius: 11px;
-      padding: 12px 20px;
+      padding: 12px 22px;
       font-size: 13.5px;
       font-weight: 700;
       display: inline-block;
@@ -166,45 +186,45 @@
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 9px;
       font-size: 12px;
       color: var(--gold-soft);
     }
     .markets span {
       background: rgba(13, 7, 9, 0.65);
       border: 1px solid var(--line);
-      padding: 6px 12px;
+      padding: 6px 13px;
       border-radius: 999px;
     }
 
-    section { scroll-margin-top: 72px; margin-bottom: 44px; }
-    .sec-title { text-align: center; margin-bottom: 24px; }
+    section { scroll-margin-top: 76px; margin-bottom: 46px; }
+    .sec-title { text-align: center; margin-bottom: 26px; }
     .sec-title h2 {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(23px, 3vw, 32px);
+      font-size: clamp(24px, 3.2vw, 34px);
       font-weight: 800;
       color: #FFFFFF;
-      margin-bottom: 6px;
+      margin-bottom: 7px;
     }
-    .sec-title p { color: var(--muted); font-size: 13.5px; max-width: 580px; margin: 0 auto; line-height: 1.6; }
+    .sec-title p { color: var(--muted); font-size: 13.8px; max-width: 640px; margin: 0 auto; line-height: 1.62; }
 
-    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: stretch; }
-    @media (min-width: 920px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: stretch; }
+    @media (min-width: 960px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
 
     .card {
       position: relative;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, var(--surface) 32%, var(--bg) 100%);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, var(--surface) 30%, var(--bg) 100%);
       border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 24px 20px 20px;
+      border-radius: 22px;
+      padding: 26px 21px 22px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
+      gap: 20px;
     }
     .card.featured {
       border-color: var(--line-strong);
-      background: linear-gradient(180deg, rgba(94, 12, 30, 0.34) 0%, var(--surface-2) 38%, var(--bg) 100%);
+      background: linear-gradient(180deg, rgba(94, 12, 30, 0.36) 0%, var(--surface-2) 38%, var(--bg) 100%);
     }
     .badge {
       position: absolute;
@@ -221,40 +241,48 @@
       white-space: nowrap;
     }
     .kicker-sm { font-size: 10px; font-weight: 800; letter-spacing: 1.1px; color: var(--gold-soft); margin-bottom: 6px; }
-    .card h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 19px; font-weight: 800; color: #FFFFFF; margin-bottom: 6px; }
+    .card h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 19.5px; font-weight: 800; color: #FFFFFF; margin-bottom: 6px; }
     .price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
-    .price { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 32px; font-weight: 800; color: var(--gold-soft); }
+    .price { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; font-weight: 800; color: var(--gold-soft); }
     .price-tag { font-size: 12px; color: var(--muted); font-weight: 600; }
-    .card-sub { font-size: 12.8px; color: var(--muted); line-height: 1.55; margin-bottom: 14px; }
+    .card-sub { font-size: 12.8px; color: var(--muted); line-height: 1.56; margin-bottom: 14px; }
 
-    .feats { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 12.8px; color: var(--ink); margin-bottom: 14px; }
+    .feats { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 12.6px; color: var(--ink); margin-bottom: 14px; }
     .feats li::before { content: "✓ "; color: var(--gold-soft); font-weight: 800; }
 
+    .addon-head {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: var(--gold-soft);
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
     .addons { display: flex; flex-direction: column; gap: 7px; margin-bottom: 12px; }
     .addon {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      background: rgba(13, 7, 9, 0.65);
+      background: rgba(13, 7, 9, 0.68);
       border: 1px solid var(--line);
       border-radius: 10px;
       padding: 9px 11px;
-      font-size: 12.2px;
+      font-size: 12px;
       cursor: pointer;
     }
     .addon label { display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 600; }
-    .addon input { accent-color: var(--gold); width: 15px; height: 15px; cursor: pointer; }
+    .addon input { accent-color: var(--gold); width: 15px; height: 15px; cursor: pointer; flex-shrink: 0; }
     .addon span { color: var(--gold-soft); font-weight: 700; white-space: nowrap; font-size: 11.5px; }
 
     .total-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: rgba(212, 175, 55, 0.08);
+      background: rgba(212, 175, 55, 0.09);
       border: 1px solid var(--line-strong);
       border-radius: 11px;
-      padding: 11px 12px;
+      padding: 11px 13px;
       font-size: 12.5px;
     }
     .total-bar strong { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; color: var(--gold-soft); }
@@ -288,18 +316,18 @@
       font-size: 12px; font-weight: 800; margin-bottom: 10px;
     }
     .step h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; color: #FFFFFF; margin-bottom: 5px; }
-    .step p { font-size: 12.8px; color: var(--muted); line-height: 1.55; }
+    .step p { font-size: 12.8px; color: var(--muted); line-height: 1.56; }
 
     .booking {
-      max-width: 780px;
+      max-width: 800px;
       margin: 0 auto 36px;
-      background: linear-gradient(180deg, rgba(94, 12, 30, 0.34) 0%, var(--surface) 100%);
+      background: linear-gradient(180deg, rgba(94, 12, 30, 0.36) 0%, var(--surface) 100%);
       border: 1px solid var(--line-strong);
       border-radius: 22px;
-      padding: 30px 20px;
+      padding: 32px 22px;
       text-align: center;
     }
-    .booking h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 23px; color: #FFFFFF; margin-bottom: 6px; }
+    .booking h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; color: #FFFFFF; margin-bottom: 6px; }
     .booking p { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
     .form-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 12px; }
     @media (min-width: 600px) { .form-grid { grid-template-columns: 1fr 1fr; } }
@@ -329,61 +357,67 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#">
-        <img src="./logo.png" alt="HK Media" />
+        <div class="brand-mark">HK</div>
+        <div class="brand-text">
+          <span class="brand-name">HK MEDIA</span>
+          <span class="brand-sub">Real Estate Growth</span>
+        </div>
       </a>
       <nav class="nav-links">
-        <a href="#pricing">Packages</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#book" class="nav-cta">Start on WhatsApp</a>
+        <a href="#pricing">Architecture</a>
+        <a href="#how-it-works">Rollout</a>
+        <a href="#book" class="nav-cta">Request Brief</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <div class="kicker">PROPERTY CARDS &amp; BUYER FUNNELS</div>
-      <h1>One Property Link That Books Viewings — No Scattered PDFs.</h1>
-      <p>Start with a $37 mobile property card, or launch a focused $499 or $1,199 acquisition setup tailored to your brokerage.</p>
+      <div class="kicker">2027 REVENUE INFRASTRUCTURE • US • UK • UAE</div>
+      <h1>Omnichannel Growth Systems for Real Estate Leaders.</h1>
+      <p>Outpace legacy brokerages with verified outbound investor pipelines, smart property deal rooms, paid acquisition funnels, and instant qualification wired directly to your desks.</p>
       <div class="hero-btns">
-        <a class="btn-wa" href="https://wa.me/923132532407?text=Hi%20HK%20Media%2C%20I%20would%20like%20to%20see%20a%20live%20property%20card%20demo." target="_blank" rel="noopener">Get Live Demo on WhatsApp</a>
+        <a class="btn-wa" href="https://wa.me/923132532407?text=Hi%20HK%20Media%2C%20I%20would%20like%20a%20live%20walkthrough%20of%20your%20property%20card%20and%20outbound%20system." target="_blank" rel="noopener">Book Executive Walkthrough</a>
         <a class="btn-ghost" href="#pricing">Compare 3 Tiers</a>
       </div>
       <div class="markets">
-        <span>USD • US Markets</span>
-        <span>GBP • UK Markets</span>
-        <span>AED • UAE Markets</span>
+        <span>United States • USD &amp; Escrow</span>
+        <span>United Kingdom • GBP &amp; Freehold</span>
+        <span>Dubai &amp; UAE • AED &amp; Off-Plan</span>
       </div>
     </section>
 
     <section id="pricing">
       <div class="sec-title">
-        <h2>Simple Pricing, Optional Add-Ons</h2>
-        <p>Pick your core tier and check only the add-ons you want.</p>
+        <h2>Select Your Growth Architecture</h2>
+        <p>Start with a $37 interactive property card, or deploy our $499 and $1,199 outbound + conversion stacks with live add-ons.</p>
       </div>
 
       <div class="grid-3">
         <!-- TIER 1: $37 -->
         <article class="card">
           <div>
-            <div class="kicker-sm">STARTER CARD</div>
+            <div class="kicker-sm">ENTRY ASSET • ONE-TIME</div>
             <h3>Digital Property Card</h3>
             <div class="price-row">
-              <div class="price" id="p37Total">$37</div>
+              <div class="price">$37</div>
               <span class="price-tag">one-time</span>
             </div>
-            <p class="card-sub">Clean mobile link for agents sharing listings, specs, and direct desk contacts.</p>
+            <p class="card-sub">Interactive deal link built for principals sharing live specs, math, and desk routing.</p>
             <ul class="feats">
-              <li>USD / GBP / AED currency toggle</li>
-              <li>Mortgage &amp; payment estimator</li>
-              <li>1-tap vCard, brochure &amp; WhatsApp</li>
+              <li>USD / GBP / AED toggle + SqFt/Acres math</li>
+              <li>Mortgage &amp; payment schedule estimator</li>
+              <li>1-tap vCard, brochure &amp; WhatsApp desk</li>
+              <li>Mobile-first shareable investor link</li>
             </ul>
+            <div class="addon-head">Optional Add-Ons</div>
             <div class="addons">
               <div class="addon">
-                <label><input type="checkbox" class="addon-37" data-add="18" onchange="calcTiers()" />Custom Domain Setup</label>
+                <label><input type="checkbox" class="addon-37" data-add="18" onchange="calcTiers()" />Custom Domain + SSL</label>
                 <span>+$18</span>
               </div>
               <div class="addon">
-                <label><input type="checkbox" class="addon-37" data-add="12" onchange="calcTiers()" />Extra 5 Listings Pack</label>
+                <label><input type="checkbox" class="addon-37" data-add="12" onchange="calcTiers()" />Extra 5 Deal Slots</label>
                 <span>+$12</span>
               </div>
             </div>
@@ -392,128 +426,132 @@
               <strong id="t37Badge">$37</strong>
             </div>
           </div>
-          <a class="btn-card" id="btn37" href="https://wa.me/923132532407" target="_blank" rel="noopener">Order $37 Card</a>
+          <a class="btn-card" id="btn37" href="https://wa.me/923132532407" target="_blank" rel="noopener">Deploy $37 Card</a>
         </article>
 
         <!-- TIER 2: $499 -->
         <article class="card featured">
-          <div class="badge">MOST POPULAR</div>
+          <div class="badge">MOST DEPLOYED</div>
           <div>
-            <div class="kicker-sm">LAUNCH BUNDLE</div>
-            <h3>Lead-Gen Launch Setup</h3>
+            <div class="kicker-sm">OUTBOUND + FUNNEL • $499</div>
+            <h3>Omnichannel Launch Bundle</h3>
             <div class="price-row">
-              <div class="price" id="p499Total">$499</div>
-              <span class="price-tag">one-time setup</span>
+              <div class="price">$499</div>
+              <span class="price-tag">one-time build</span>
             </div>
-            <p class="card-sub">Branded property card plus campaign wiring to capture buyer inquiries fast.</p>
+            <p class="card-sub">Everything wired to attract family offices, cross-border buyers, and qualified inquiries.</p>
             <ul class="feats">
               <li>Pro Property Card (up to 10 listings)</li>
-              <li>Meta &amp; LinkedIn lead-gen setup</li>
-              <li>WhatsApp &amp; calendar routing</li>
+              <li>Verified buyer &amp; investor outbound list (500)</li>
+              <li>Meta &amp; LinkedIn high-intent ad funnels</li>
+              <li>Automated WhatsApp &amp; calendar qualification</li>
             </ul>
+            <div class="addon-head">Optional Add-Ons</div>
             <div class="addons">
               <div class="addon">
-                <label><input type="checkbox" class="addon-499" data-add="120" checked onchange="calcTiers()" />Short-Form Promo Reels (3)</label>
-                <span>+$120</span>
+                <label><input type="checkbox" class="addon-499" data-add="140" checked onchange="calcTiers()" />Short-Form Deal Reels (4)</label>
+                <span>+$140</span>
               </div>
               <div class="addon">
-                <label><input type="checkbox" class="addon-499" data-add="90" onchange="calcTiers()" />CRM Sheet &amp; Lead Tags</label>
-                <span>+$90</span>
-              </div>
-              <div class="addon">
-                <label><input type="checkbox" class="addon-499" data-add="110" onchange="calcTiers()" />Follow-Up Email Sequence</label>
+                <label><input type="checkbox" class="addon-499" data-add="110" onchange="calcTiers()" />Cold Email Infra + Warmup</label>
                 <span>+$110</span>
+              </div>
+              <div class="addon">
+                <label><input type="checkbox" class="addon-499" data-add="95" onchange="calcTiers()" />CRM Deal-Stage Tracker</label>
+                <span>+$95</span>
               </div>
             </div>
             <div class="total-bar">
               <span>Configured Total</span>
-              <strong id="t499Badge">$619</strong>
+              <strong id="t499Badge">$639</strong>
             </div>
           </div>
-          <a class="btn-card wa" id="btn499" href="https://wa.me/923132532407" target="_blank" rel="noopener">Launch $499 Bundle</a>
+          <a class="btn-card wa" id="btn499" href="https://wa.me/923132532407" target="_blank" rel="noopener">Launch $499 System</a>
         </article>
 
         <!-- TIER 3: $1,199 -->
         <article class="card">
           <div>
-            <div class="kicker-sm">FULL SYSTEM</div>
-            <h3>Brokerage Growth System</h3>
+            <div class="kicker-sm">FULL COMMAND • $1,199</div>
+            <h3>Brokerage Revenue Engine</h3>
             <div class="price-row">
-              <div class="price" id="p1199Total">$1,199</div>
+              <div class="price">$1,199</div>
               <span class="price-tag">full build</span>
             </div>
-            <p class="card-sub">Multi-agent cards, ad funnels, and automated booking built for active teams.</p>
+            <p class="card-sub">Category-defining acquisition stack: outbound infra, multi-desk cards, AI triage, and retargeting.</p>
             <ul class="feats">
-              <li>Multi-agent cards &amp; desk routing</li>
-              <li>Paid ad funnels + retargeting setup</li>
-              <li>Automated viewing booking flow</li>
+              <li>Multi-agent cards + territory desk routing</li>
+              <li>Dedicated outbound domains (SPF/DKIM/DMARC)</li>
+              <li>Intent-scored investor list (1,500 contacts)</li>
+              <li>Paid retargeting + no-show reminder flows</li>
             </ul>
+            <div class="addon-head">Optional Add-Ons</div>
             <div class="addons">
               <div class="addon">
-                <label><input type="checkbox" class="addon-1199" data-add="250" checked onchange="calcTiers()" />Creative Testing Pack (6 Ads)</label>
-                <span>+$250</span>
+                <label><input type="checkbox" class="addon-1199" data-add="260" checked onchange="calcTiers()" />Creative Split-Test Pack (6 Ads)</label>
+                <span>+$260</span>
               </div>
               <div class="addon">
-                <label><input type="checkbox" class="addon-1199" data-add="180" onchange="calcTiers()" />Outbound Email Domain Setup</label>
-                <span>+$180</span>
+                <label><input type="checkbox" class="addon-1199" data-add="190" onchange="calcTiers()" />AI Lead Scoring &amp; Routing</label>
+                <span>+$190</span>
               </div>
               <div class="addon">
-                <label><input type="checkbox" class="addon-1199" data-add="220" onchange="calcTiers()" />Priority 30-Day Optimization</label>
-                <span>+$220</span>
+                <label><input type="checkbox" class="addon-1199" data-add="210" onchange="calcTiers()" />30-Day Conversion Sprint</label>
+                <span>+$210</span>
               </div>
             </div>
             <div class="total-bar">
               <span>Configured Total</span>
-              <strong id="t1199Badge">$1,449</strong>
+              <strong id="t1199Badge">$1,459</strong>
             </div>
           </div>
-          <a class="btn-card" id="btn1199" href="https://wa.me/923132532407" target="_blank" rel="noopener">Start $1,199 System</a>
+          <a class="btn-card" id="btn1199" href="https://wa.me/923132532407" target="_blank" rel="noopener">Build $1,199 Engine</a>
         </article>
       </div>
     </section>
 
     <section id="how-it-works">
       <div class="sec-title">
-        <h2>How It Works</h2>
-        <p>Three clean steps from raw listings to booked calls.</p>
+        <h2>How We Roll Out</h2>
+        <p>Engineered for deliverability, investor trust, and measurable deal-room velocity.</p>
       </div>
       <div class="steps">
         <div class="step">
           <div class="step-num">1</div>
-          <h3>Pick Tier &amp; Add-Ons</h3>
-          <p>Choose $37, $499, or $1,199 and check only the deliverables your team needs.</p>
+          <h3>Infra &amp; Buyer Cohorts</h3>
+          <p>We map target investor segments, configure clean routing, and prepare deal assets.</p>
         </div>
         <div class="step">
           <div class="step-num">2</div>
-          <h3>Brand &amp; Connect</h3>
-          <p>We wire your listings, currency math, desk routing, and inquiry tracking.</p>
+          <h3>Cards, Outbound &amp; Ads</h3>
+          <p>Smart property cards, outbound sequences, and paid funnels launch in sync.</p>
         </div>
         <div class="step">
           <div class="step-num">3</div>
-          <h3>Share &amp; Convert</h3>
-          <p>Send one mobile link and route serious buyers straight to WhatsApp or calendar.</p>
+          <h3>Qualified Desk Bookings</h3>
+          <p>Every inquiry arrives pre-framed with currency math, desk context, and call times.</p>
         </div>
       </div>
     </section>
 
     <section id="book" class="booking">
-      <h2>Lock Your Scope on WhatsApp</h2>
-      <p>Your selected tier and checked add-ons are sent automatically.</p>
+      <h2>Lock Your Architecture Brief</h2>
+      <p>Your selected tier and checked add-ons transfer straight into WhatsApp.</p>
       <div class="form-grid">
-        <input id="leadName" type="text" placeholder="Your Name" />
-        <input id="leadBrokerage" type="text" placeholder="Brokerage / Developer Name" />
+        <input id="leadName" type="text" placeholder="Principal / Managing Partner Name" />
+        <input id="leadBrokerage" type="text" placeholder="Brokerage / Developer Entity" />
         <select id="leadTier">
           <option value="37">Digital Property Card ($37)</option>
-          <option value="499" selected>Lead-Gen Launch Setup ($499)</option>
-          <option value="1199">Brokerage Growth System ($1,199)</option>
+          <option value="499" selected>Omnichannel Launch Bundle ($499)</option>
+          <option value="1199">Brokerage Revenue Engine ($1,199)</option>
         </select>
-        <input id="leadMarket" type="text" placeholder="Primary Market (US / UK / UAE)" />
+        <input id="leadMarket" type="text" placeholder="Target Markets (US / UK / UAE)" />
       </div>
       <button type="button" class="btn-wa" style="width:100%;" onclick="submitLead()">Continue on WhatsApp</button>
     </section>
 
     <footer>
-      © 2027 <strong>HK Media</strong> • Real Estate Property Cards &amp; Lead Funnels
+      © 2027 <strong>HK Media</strong> • Real Estate Growth Architecture
     </footer>
   </main>
 
@@ -521,8 +559,8 @@
     const WA_NUMBER = "923132532407";
     const state = {
       37: { base: 37, total: 37, label: "Digital Property Card", items: [] },
-      499: { base: 499, total: 499, label: "Lead-Gen Launch Setup", items: [] },
-      1199: { base: 1199, total: 1199, label: "Brokerage Growth System", items: [] }
+      499: { base: 499, total: 499, label: "Omnichannel Launch Bundle", items: [] },
+      1199: { base: 1199, total: 1199, label: "Brokerage Revenue Engine", items: [] }
     };
 
     function fmt(n) {
@@ -563,7 +601,7 @@
       const tierKey = Number(document.getElementById("leadTier").value);
       const info = state[tierKey];
       const msg = encodeURIComponent(
-        `Hi HK Media,\nName: ${name}\nBrokerage: ${brokerage}\nMarket: ${market}\nTier: ${info.label} (${fmt(info.total)})\nAdd-ons: ${info.items.join(", ") || "None"}`
+        `Hi HK Media,\nName: ${name}\nEntity: ${brokerage}\nMarkets: ${market}\nTier: ${info.label} (${fmt(info.total)})\nAdd-ons: ${info.items.join(", ") || "None"}`
       );
       window.open(`https://wa.me/${WA_NUMBER}?text=${msg}`, "_blank", "noopener");
     }
