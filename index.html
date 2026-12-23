@@ -60,15 +60,25 @@
     .brand {
       display: flex;
       align-items: center;
+      gap: 10px;
       text-decoration: none;
       flex-shrink: 0;
     }
     .brand img {
-      height: 36px;
+      height: 38px;
       width: auto;
-      max-width: 190px;
+      max-width: 210px;
       object-fit: contain;
       display: block;
+      border-radius: 6px;
+    }
+    .logo-fallback {
+      display: none;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 1.2px;
+      color: #2A0810;
     }
 
     .nav-links {
@@ -340,9 +350,9 @@
         <img
           src="./logo.png"
           alt="HK Media"
-          onerror="this.onerror=null; this.src='/pagecraft-studio/logo.png'; this.onerror=function(){ this.remove(); document.getElementById('logoFallback').style.display='inline-flex'; };"
+          onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='inline-flex';"
         />
-        <span id="logoFallback" style="display:none; font-family:'Cormorant Garamond',Georgia,serif; font-weight:800; font-size:20px; letter-spacing:1.2px; color:#2A0810;">HK MEDIA</span>
+        <span id="logoFallback" class="logo-fallback">HK MEDIA</span>
       </a>
       <nav class="nav-links">
         <a href="#pricing">Architecture</a>
@@ -581,4 +591,27 @@
       updateTier(37, ".addon-37", "t37Badge", "btn37");
       updateTier(499, ".addon-499", "t499Badge", "btn499");
       updateTier(1199, ".addon-1199", "t1199Badge", "btn1199");
-      document.getElementById("heroCalendlyBtn").href = buildCalend
+      document.getElementById("heroCalendlyBtn").href = buildCalendlyUrl({
+        a1: "Executive Walkthrough"
+      });
+    }
+
+    function submitLead() {
+      const name = document.getElementById("leadName").value.trim();
+      const brokerage = document.getElementById("leadBrokerage").value.trim();
+      const market = document.getElementById("leadMarket").value.trim() || "US / UK / UAE";
+      const tierKey = Number(document.getElementById("leadTier").value);
+      const info = state[tierKey];
+      const url = buildCalendlyUrl({
+        name: name || undefined,
+        a1: `${info.label} (${fmt(info.total)})`,
+        a2: `Entity: ${brokerage || "N/A"} | Markets: ${market}`,
+        a3: `Add-ons: ${info.items.join(", ") || "None"}`
+      });
+      window.open(url, "_blank", "noopener");
+    }
+
+    calcTiers();
+  </script>
+</body>
+</html>
