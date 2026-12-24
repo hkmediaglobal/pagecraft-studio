@@ -3,24 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PageCraft Studio | HK Media</title>
+  <title>HK Media | Omnichannel Agency Funnel</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-dark: #0e070a;
-      --bg-panel: #170b10;
-      --bg-card: #1f1016;
+      --bg: #0b0608;
+      --panel: #150b10;
+      --card: #1d0f16;
       --burgundy: #5c1628;
-      --burgundy-glow: #7c1f37;
+      --burgundy-glow: #7d1f38;
       --gold: #d9b066;
-      --gold-soft: #f0d79c;
+      --gold-soft: #f3dfb0;
       --text: #f7f1f2;
-      --muted: #b8a5ab;
-      --border: rgba(217, 176, 102, 0.24);
-      --wa: #16a34a;
-      --wa-dark: #15803d;
+      --muted: #b9a6ad;
+      --border: rgba(217, 176, 102, 0.25);
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -28,211 +26,372 @@
     html, body {
       min-height: 100vh;
       background:
-        radial-gradient(circle at 50% 0%, rgba(124, 31, 55, 0.35), transparent 52%),
-        linear-gradient(180deg, #0b0508 0%, var(--bg-dark) 100%);
+        radial-gradient(circle at 50% 0%, rgba(125, 31, 56, 0.36), transparent 52%),
+        linear-gradient(180deg, #080406 0%, var(--bg) 100%);
       color: var(--text);
       font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
     }
 
-    .wrap {
-      max-width: 1060px;
+    .container {
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 28px 16px 56px;
+      padding: 28px 18px 64px;
     }
 
-    .hero {
-      background:
-        radial-gradient(circle at 85% 15%, rgba(217, 176, 102, 0.16), transparent 45%),
-        linear-gradient(160deg, var(--burgundy-glow) 0%, var(--burgundy) 58%, #280912 100%);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 28px 24px;
-      margin-bottom: 18px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-    }
-
-    .top-row {
+    header.nav {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      justify-content: space-between;
+      gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 18px;
+      margin-bottom: 24px;
     }
 
     .brand {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: 14px;
+      font-size: 16px;
       font-weight: 700;
-      letter-spacing: 2.4px;
+      letter-spacing: 2.6px;
       color: var(--gold-soft);
+      text-transform: uppercase;
     }
 
-    .pill {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--gold-soft);
-      background: rgba(14, 7, 10, 0.45);
-      border: 1px solid rgba(217, 176, 102, 0.35);
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-
-    h1 {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: clamp(26px, 4vw, 40px);
-      line-height: 1.15;
-      color: #fff;
-      margin-bottom: 10px;
-    }
-
-    .sub {
-      color: var(--muted);
-      font-size: 14px;
-      max-width: 680px;
-      line-height: 1.6;
-      margin-bottom: 20px;
-    }
-
-    .cta-row {
+    .nav-links {
       display: flex;
-      gap: 12px;
+      align-items: center;
+      gap: 18px;
       flex-wrap: wrap;
+      font-size: 13px;
+      font-weight: 600;
     }
 
-    .btn-gold, .btn-wa, .btn-ghost {
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .nav-links a:hover { color: #fff; }
+
+    .btn-gold, .btn-ghost {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       text-decoration: none;
       border-radius: 12px;
-      padding: 13px 18px;
+      padding: 13px 20px;
       font-size: 13.5px;
       font-weight: 800;
       cursor: pointer;
       border: none;
+      transition: transform 0.15s ease;
     }
 
     .btn-gold {
-      background: linear-gradient(135deg, var(--gold) 0%, #c69948 100%);
-      color: #18070c;
-    }
-
-    .btn-wa {
-      background: linear-gradient(135deg, var(--wa) 0%, var(--wa-dark) 100%);
-      color: #fff;
+      background: linear-gradient(135deg, var(--gold) 0%, #c49440 100%);
+      color: #19080d;
     }
 
     .btn-ghost {
-      background: rgba(14, 7, 10, 0.5);
+      background: rgba(255, 255, 255, 0.06);
       color: var(--text);
       border: 1px solid var(--border);
     }
 
-    .grid {
+    .btn-gold:hover, .btn-ghost:hover { transform: translateY(-1px); }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 15%, rgba(217, 176, 102, 0.18), transparent 45%),
+        linear-gradient(155deg, var(--burgundy-glow) 0%, var(--burgundy) 58%, #260811 100%);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 36px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      background: rgba(11, 6, 8, 0.45);
+      border: 1px solid rgba(217, 176, 102, 0.35);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(28px, 4.5vw, 46px);
+      line-height: 1.14;
+      color: #fff;
+      max-width: 820px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: rgba(247, 241, 242, 0.86);
+      font-size: 15px;
+      max-width: 700px;
+      margin-bottom: 22px;
+    }
+
+    .cta-group { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 28px 0 14px;
+    }
+
+    .section-head h2 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 24px;
+      color: #fff;
+    }
+
+    .section-head span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-soft);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-bottom: 18px;
+      gap: 16px;
     }
 
-    @media (max-width: 820px) {
-      .grid { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 860px) { .grid-3 { grid-template-columns: 1fr; } }
 
     .card {
-      background: var(--bg-card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px;
-    }
-
-    .card h2 {
-      font-size: 16px;
-      color: var(--gold-soft);
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .calendly-box {
-      background: var(--bg-panel);
-      border: 1px solid var(--gold);
       border-radius: 20px;
       padding: 22px;
       display: flex;
+      flex-direction: column;
       justify-content: space-between;
-      align-items: center;
       gap: 16px;
+    }
+
+    .card.featured {
+      border-color: var(--gold);
+      background: linear-gradient(180deg, rgba(92, 22, 40, 0.35) 0%, var(--card) 100%);
+    }
+
+    .tier-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold-soft);
+    }
+
+    .price {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 36px;
+      font-weight: 700;
+      color: #fff;
+      margin: 6px 0;
+    }
+
+    .card p { font-size: 13px; color: var(--muted); }
+
+    ul.features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text);
+      margin-top: 8px;
+    }
+
+    ul.features li::before {
+      content: "✓ ";
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .channels {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 860px) { .channels { grid-template-columns: repeat(2, 1fr); } }
+
+    .ch-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .ch-box strong { display: block; color: var(--gold-soft); font-size: 14px; margin-bottom: 5px; }
+    .ch-box span { font-size: 12.5px; color: var(--muted); }
+
+    .audit-banner {
+      margin-top: 28px;
+      background: var(--panel);
+      border: 1px solid var(--gold);
+      border-radius: 22px;
+      padding: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
       flex-wrap: wrap;
     }
 
-    .calendly-box h3 {
+    .audit-banner h3 {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: 20px;
+      font-size: 24px;
       color: #fff;
       margin-bottom: 4px;
     }
 
-    .calendly-box p {
-      font-size: 13px;
+    .audit-banner p { font-size: 13.5px; color: var(--muted); }
+
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 12px;
       color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="hero">
-      <div class="top-row">
-        <div class="brand">HK MEDIA · PAGECRAFT STUDIO</div>
-        <div class="pill">Funnels · Digital Cards · Paid Ads</div>
-      </div>
-      <h1>Conversion Funnels &amp; Digital Cards That Close</h1>
-      <p class="sub">
-        Mobile-first digital cards, high-converting single-page funnels, and Meta/TikTok ad systems built for service brands and travel agencies.
-      </p>
-      <div class="cta-row">
-        <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-          Book Free Audit Call
-        </a>
-        <a class="btn-wa" href="https://wa.me/923148872098?text=Assalam%20o%20Alaikum%2C%20I%20visited%20PageCraft%20Studio%20and%20want%20to%20discuss%20a%20funnel." target="_blank" rel="noopener">
-          WhatsApp Desk
-        </a>
-        <a class="btn-ghost" href="https://hkmediaglobal.github.io/travel-plan/" target="_blank" rel="noopener">
-          View Umrah Demo
-        </a>
-      </div>
+  <div class="container">
+    <header class="nav">
+      <div class="brand">HK MEDIA</div>
+      <nav class="nav-links">
+        <a href="#channels">Omnichannel</a>
+        <a href="#ladder">Value Ladder</a>
+        <a href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Audit Call</a>
+      </nav>
+      <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
+        Book Free Audit Call
+      </a>
     </header>
 
-    <section class="grid">
-      <div class="card">
-        <h2>Interactive Funnels</h2>
-        <p>Live calculators, package tiers, and pre-filled WhatsApp lead capture engineered for higher inquiry quality.</p>
-      </div>
-      <div class="card">
-        <h2>Mobile Travel Cards</h2>
-        <p>Fast-loading dark-gold agency cards with map pins, vCard contact save, and modal estimators.</p>
-      </div>
-      <div class="card">
-        <h2>Ads &amp; Content Systems</h2>
-        <p>Creative hooks, pixel-ready landing pages, and weekly content charts for steady inbound leads.</p>
+    <section class="hero">
+      <div class="badge">International B2B &amp; Growth System</div>
+      <h1>Omnichannel Funnels That Turn Cold Traffic Into Booked Calls</h1>
+      <p>
+        Built by HK Media for US, UK, and global service brands — pairing high-converting landing pages, paid social funnels, and CRM/WhatsApp follow-up under one revenue engine.
+      </p>
+      <div class="cta-group">
+        <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
+          Schedule Your Free Audit
+        </a>
+        <a class="btn-ghost" href="#ladder">Compare Packages</a>
       </div>
     </section>
 
-    <section class="calendly-box">
+    <div class="section-head" id="channels">
+      <h2>Omnichannel Architecture</h2>
+      <span>Synchronized Touchpoints</span>
+    </div>
+    <section class="channels">
+      <div class="ch-box">
+        <strong>Meta &amp; TikTok Ads</strong>
+        <span>Hook-tested creatives, pixel events, and retargeting audiences.</span>
+      </div>
+      <div class="ch-box">
+        <strong>Landing Funnels</strong>
+        <span>Single-page conversion architecture with qualification &amp; proof.</span>
+      </div>
+      <div class="ch-box">
+        <strong>LinkedIn &amp; Outbound</strong>
+        <span>Decision-maker positioning paired with warm DM sequences.</span>
+      </div>
+      <div class="ch-box">
+        <strong>Calendly &amp; Instant Sync</strong>
+        <span>Direct calendar routing with automated pre-call reminders.</span>
+      </div>
+    </section>
+
+    <div class="section-head" id="ladder">
+      <h2>Value Ladder</h2>
+      <span>Entry to Full Scale</span>
+    </div>
+    <section class="grid-3">
+      <article class="card">
+        <div>
+          <div class="tier-tag">Entry Asset</div>
+          <div class="price">$37</div>
+          <p>Digital Agency Card &amp; Funnel Blueprint for fast proof of concept.</p>
+          <ul class="features">
+            <li>Mobile-first interactive digital card</li>
+            <li>Direct Calendly &amp; contact routing</li>
+            <li>Offer positioning checklist</li>
+            <li>Creditable toward higher tiers</li>
+          </ul>
+        </div>
+        <a class="btn-ghost" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
+          Claim $37 Card Audit
+        </a>
+      </article>
+
+      <article class="card featured">
+        <div>
+          <div class="tier-tag">Sprint Funnel · Most Popular</div>
+          <div class="price">$499</div>
+          <p>Done-for-you conversion funnel &amp; tracking setup built to capture leads.</p>
+          <ul class="features">
+            <li>Custom multi-section agency funnel</li>
+            <li>Calendly &amp; CRM webhook integration</li>
+            <li>Ad creative angles &amp; copy framework</li>
+            <li>Pixel &amp; event verification</li>
+          </ul>
+        </div>
+        <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
+          Book $499 Sprint Call
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="tier-tag">Full Growth System</div>
+          <div class="price">$1,200</div>
+          <p>End-to-end omnichannel acquisition, creative testing, and pipeline scaling.</p>
+          <ul class="features">
+            <li>Everything in $37 Card &amp; $499 Sprint</li>
+            <li>Multi-channel Meta, TikTok &amp; LinkedIn ads</li>
+            <li>Weekly creative iterations &amp; reporting</li>
+            <li>Dedicated funnel &amp; booking optimization</li>
+          </ul>
+        </div>
+        <a class="btn-ghost" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
+          Apply for $1,200 System
+        </a>
+      </article>
+    </section>
+
+    <section class="audit-banner">
       <div>
-        <h3>Free Funnel &amp; Ad Audit Call</h3>
-        <p>Pick a 15-minute slot on Calendly to review your current pages, WhatsApp flow, and campaign setup.</p>
+        <h3>Ready to Map Your Omnichannel Pipeline?</h3>
+        <p>Lock a free audit slot on Calendly and walk through your current funnel bottlenecks.</p>
       </div>
       <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-        Open Calendly Scheduler →
+        Open Calendly Booking →
       </a>
     </section>
+
+    <footer>HK Media · International Growth &amp; Funnel Engineering</footer>
   </div>
 </body>
 </html>
