@@ -30,12 +30,14 @@
       color: var(--text-light);
       font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.55;
+      overflow-x: hidden;
     }
 
     .topbar {
       position: sticky;
       top: 0;
       z-index: 50;
+      width: 100%;
       background: var(--top-bg);
       color: var(--burgundy);
       border-bottom: 1px solid rgba(90, 20, 38, 0.14);
@@ -69,24 +71,31 @@
     .nav-group { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
     .nav-group a { color: var(--burgundy); text-decoration: none; font-size: 13.5px; font-weight: 700; }
 
-    .btn-burgundy {
+    .btn-burgundy,
+    a.btn-burgundy,
+    button.btn-burgundy,
+    .nav-group a.btn-burgundy {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       text-decoration: none;
-      border: 1px solid rgba(214, 173, 99, 0.55);
+      border: 1px solid rgba(214, 173, 99, 0.7) !important;
       border-radius: 12px;
       padding: 12px 18px;
       font-family: inherit;
       font-size: 13.5px;
       font-weight: 800;
-      color: #fff;
-      background: linear-gradient(180deg, #741b33 0%, var(--burgundy) 100%);
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      background: linear-gradient(180deg, #741b33 0%, #5a1426 100%) !important;
+      opacity: 1 !important;
       cursor: pointer;
+      white-space: nowrap;
     }
 
-    .btn-dark {
+    .btn-dark,
+    a.btn-dark {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -98,12 +107,21 @@
       font-family: inherit;
       font-size: 13.5px;
       font-weight: 700;
-      color: var(--gold-soft);
+      color: var(--gold-soft) !important;
+      -webkit-text-fill-color: var(--gold-soft) !important;
       background: rgba(255, 255, 255, 0.04);
       cursor: pointer;
     }
 
-    .container { max-width: 920px; margin: 0 auto; padding: 28px 16px 68px; display: flex; flex-direction: column; gap: 26px; }
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 16px 68px;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
 
     .panel {
       background:
@@ -299,7 +317,7 @@
           </ul>
           <div class="outcome-box">Best for solo agents &amp; brokers who want a high-converting global link immediately.</div>
           <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Claim $37 Card on Calendly</a>
-          <a class="btn-dark" href="https://hkmediaglobal.github.io/travel-plan/" target="_blank" rel="noopener">Preview Live Global Card →</a>
+          <a class="btn-dark" href="https://hkmediaglobal.github.io/hk-intnl-card/" target="_blank" rel="noopener">Preview Live Global Card →</a>
         </article>
 
         <article class="tier-card">
@@ -315,7 +333,7 @@
           </ul>
           <div class="outcome-box">Everything wired once so you start collecting qualified buyer &amp; investor leads fast.</div>
           <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Launch $299 Bundle on Calendly</a>
-          <a class="btn-dark" href="https://hkmediaglobal.github.io/travel-plan/" target="_blank" rel="noopener">Preview Live Global Card →</a>
+          <a class="btn-dark" href="https://hkmediaglobal.github.io/hk-intnl-card/" target="_blank" rel="noopener">Preview Live Global Card →</a>
         </article>
       </div>
     </section>
