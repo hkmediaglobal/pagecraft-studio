@@ -3,276 +3,436 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HK Media | Real Estate Omnichannel Funnel</title>
+  <title>HK Media | Executive Omnichannel Growth Systems</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b0608;
-      --panel: #150b10;
-      --card: #1d0f16;
-      --burgundy: #5c1628;
-      --burgundy-glow: #7d1f38;
-      --gold: #d9b066;
-      --gold-soft: #f3dfb0;
-      --text: #f7f1f2;
-      --muted: #b9a6ad;
-      --border: rgba(217, 176, 102, 0.25);
+      --top-bg: #f6efe9;
+      --burgundy: #5a1426;
+      --card-bg: #16090e;
+      --gold: #d6ad63;
+      --gold-soft: #f2dca8;
+      --text-light: #f8f2f0;
+      --muted: #cbb9b5;
+      --border: rgba(214, 173, 99, 0.34);
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
-    html, body {
+    body {
       min-height: 100vh;
       background:
-        radial-gradient(circle at 50% 0%, rgba(125, 31, 56, 0.36), transparent 52%),
-        linear-gradient(180deg, #080406 0%, var(--bg) 100%);
-      color: var(--text);
+        radial-gradient(circle at 50% 8%, rgba(122, 26, 52, 0.42), transparent 48%),
+        linear-gradient(180deg, #120509 0%, #0b0406 100%);
+      color: var(--text-light);
       font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.55;
     }
 
-    .container { max-width: 1140px; margin: 0 auto; padding: 28px 18px 64px; }
-
-    header.nav {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 14px; flex-wrap: wrap; margin-bottom: 24px;
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--top-bg);
+      color: var(--burgundy);
+      border-bottom: 1px solid rgba(90, 20, 38, 0.14);
     }
 
-    .brand {
-      font-family: 'Cinzel', Georgia, serif; font-size: 16px; font-weight: 700;
-      letter-spacing: 2.6px; color: var(--gold-soft); text-transform: uppercase;
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
     }
 
-    .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
-    .nav-links a { color: var(--muted); text-decoration: none; }
-    .nav-links a:hover { color: #fff; }
-
-    .btn-gold, .btn-ghost {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      text-decoration: none; border-radius: 12px; padding: 13px 20px;
-      font-size: 13.5px; font-weight: 800; cursor: pointer; border: none;
-      transition: transform 0.15s ease;
+    .logo-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
     }
 
-    .btn-gold { background: linear-gradient(135deg, var(--gold) 0%, #c49440 100%); color: #19080d; }
-    .btn-ghost { background: rgba(255, 255, 255, 0.06); color: var(--text); border: 1px solid var(--border); }
-    .btn-gold:hover, .btn-ghost:hover { transform: translateY(-1px); }
+    .logo-img {
+      height: 44px;
+      width: auto;
+      max-width: 180px;
+      object-fit: contain;
+      display: block;
+    }
 
-    .hero {
+    .nav-group { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .nav-group a { color: var(--burgundy); text-decoration: none; font-size: 13.5px; font-weight: 700; }
+
+    .btn-burgundy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      border: 1px solid rgba(214, 173, 99, 0.55);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #fff;
+      background: linear-gradient(180deg, #741b33 0%, var(--burgundy) 100%);
+      cursor: pointer;
+    }
+
+    .btn-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      border: 1px solid rgba(214, 173, 99, 0.35);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--gold-soft);
+      background: rgba(255, 255, 255, 0.04);
+      cursor: pointer;
+    }
+
+    .container { max-width: 920px; margin: 0 auto; padding: 28px 16px 68px; display: flex; flex-direction: column; gap: 26px; }
+
+    .panel {
       background:
-        radial-gradient(circle at 85% 15%, rgba(217, 176, 102, 0.18), transparent 45%),
-        linear-gradient(155deg, var(--burgundy-glow) 0%, var(--burgundy) 58%, #260811 100%);
-      border: 1px solid var(--border); border-radius: 26px;
-      padding: 36px 28px; margin-bottom: 24px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+        radial-gradient(circle at 50% 0%, rgba(122, 26, 52, 0.45), transparent 55%),
+        linear-gradient(180deg, #2b0b14 0%, var(--card-bg) 100%);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 32px 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
     }
 
-    .badge {
-      display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1px;
-      text-transform: uppercase; color: var(--gold-soft);
-      background: rgba(11, 6, 8, 0.45); border: 1px solid rgba(217, 176, 102, 0.35);
-      padding: 6px 12px; border-radius: 999px; margin-bottom: 14px;
+    .hero { text-align: center; }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 16px;
+      background: rgba(14, 4, 8, 0.45);
+      margin-bottom: 18px;
     }
 
     h1 {
-      font-family: 'Cinzel', Georgia, serif; font-size: clamp(28px, 4.5vw, 46px);
-      line-height: 1.14; color: #fff; max-width: 860px; margin-bottom: 12px;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.14;
+      color: #fff;
+      max-width: 720px;
+      margin: 0 auto 14px;
     }
 
-    .hero p { color: rgba(247, 241, 242, 0.88); font-size: 15px; max-width: 740px; margin-bottom: 22px; }
-    .cta-group { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero p { color: var(--muted); font-size: 15px; max-width: 610px; margin: 0 auto 22px; }
 
-    .metrics {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px;
-    }
-    @media (max-width: 860px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+    .hero-actions { display: flex; flex-direction: column; align-items: center; gap: 10px; max-width: 390px; margin: 0 auto 20px; }
+    .hero-actions a { width: 100%; }
 
-    .metric-card {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 18px;
-    }
-    .metric-card strong { display: block; font-family: 'Cinzel', serif; font-size: 24px; color: var(--gold); }
-    .metric-card span { font-size: 12.5px; color: var(--muted); }
-
-    .section-head {
-      display: flex; align-items: baseline; justify-content: space-between;
-      gap: 12px; flex-wrap: wrap; margin: 28px 0 14px;
-    }
-    .section-head h2 { font-family: 'Cinzel', Georgia, serif; font-size: 24px; color: #fff; }
-    .section-head span {
-      font-size: 12px; font-weight: 700; color: var(--gold-soft);
-      text-transform: uppercase; letter-spacing: 1px;
+    .markets { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .market-pill {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--gold-soft);
+      background: rgba(14, 4, 8, 0.55);
+      border: 1px solid rgba(214, 173, 99, 0.28);
+      border-radius: 999px;
+      padding: 7px 16px;
     }
 
-    .channels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-    @media (max-width: 860px) { .channels { grid-template-columns: repeat(2, 1fr); } }
+    .sec-head { text-align: center; margin-bottom: 18px; }
+    .sec-head h2 { font-family: 'Cinzel', Georgia, serif; font-size: clamp(24px, 3.6vw, 34px); color: #fff; margin-bottom: 6px; }
+    .sec-head p { color: var(--muted); font-size: 14px; max-width: 620px; margin: 0 auto; }
 
-    .ch-box {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 18px;
-    }
-    .ch-box strong { display: block; color: var(--gold-soft); font-size: 14px; margin-bottom: 6px; }
-    .ch-box span { font-size: 12.5px; color: var(--muted); }
+    .stack { display: flex; flex-direction: column; gap: 18px; }
 
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    @media (max-width: 860px) { .grid-3 { grid-template-columns: 1fr; } }
-
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
-      padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
-    }
-    .card.featured {
-      border-color: var(--gold);
-      background: linear-gradient(180deg, rgba(92, 22, 40, 0.36) 0%, var(--card) 100%);
+    .tier-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(90, 20, 38, 0.35) 0%, #14080d 55%);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
 
-    .tier-tag { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--gold-soft); }
-    .price { font-family: 'Cinzel', Georgia, serif; font-size: 38px; font-weight: 700; color: #fff; margin: 6px 0; }
-    .card p { font-size: 13px; color: var(--muted); }
-
-    ul.features {
-      list-style: none; display: flex; flex-direction: column; gap: 9px;
-      font-size: 13px; color: var(--text); margin-top: 10px;
+    .ribbon {
+      position: absolute;
+      top: -12px;
+      right: 18px;
+      background: var(--gold);
+      color: #19080d;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
     }
-    ul.features li::before { content: "✓ "; color: var(--gold); font-weight: 800; }
 
-    .audit-banner {
-      margin-top: 28px; background: var(--panel); border: 1px solid var(--gold);
-      border-radius: 22px; padding: 26px; display: flex; align-items: center;
-      justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    .tier-kicker { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold-soft); }
+    .tier-title { font-size: 22px; font-weight: 800; color: #fff; }
+    .price-line { display: flex; align-items: baseline; gap: 8px; }
+    .price-num { font-family: 'Cinzel', Georgia, serif; font-size: 38px; font-weight: 700; color: #fff; }
+    .price-unit { font-size: 13px; color: var(--muted); }
+
+    .feat-list { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; color: var(--text-light); }
+    .feat-list li::before { content: "✓ "; color: var(--gold); font-weight: 800; }
+
+    .outcome-box {
+      background: rgba(10, 4, 7, 0.65);
+      border: 1px solid rgba(214, 173, 99, 0.25);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--gold-soft);
     }
-    .audit-banner h3 { font-family: 'Cinzel', Georgia, serif; font-size: 24px; color: #fff; margin-bottom: 4px; }
-    .audit-banner p { font-size: 13.5px; color: var(--muted); }
 
-    footer { margin-top: 32px; text-align: center; font-size: 12px; color: var(--muted); }
+    .steps { display: flex; flex-direction: column; gap: 14px; }
+    .step-card {
+      background: rgba(14, 5, 9, 0.72);
+      border: 1px solid rgba(214, 173, 99, 0.25);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .step-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 28px; height: 28px; border-radius: 8px;
+      background: var(--burgundy); border: 1px solid var(--gold);
+      color: var(--gold-soft); font-weight: 800; font-size: 13px; margin-bottom: 10px;
+    }
+    .step-card h3 { font-size: 18px; color: #fff; margin-bottom: 4px; }
+    .step-card p { font-size: 13.5px; color: var(--muted); }
+
+    .form-card { text-align: center; }
+    .form-grid { display: flex; flex-direction: column; gap: 12px; max-width: 540px; margin: 18px auto 0; }
+    .form-grid input, .form-grid select {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(214, 173, 99, 0.35);
+      background: rgba(12, 4, 8, 0.85);
+      color: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .form-grid input::placeholder { color: #9c8886; }
+
+    footer { text-align: center; font-size: 12px; color: var(--muted); padding-top: 8px; }
+    .footer-pill {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--gold-soft);
+      font-size: 12px;
+      font-weight: 700;
+    }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header class="nav">
-      <div class="brand">HK MEDIA</div>
-      <nav class="nav-links">
-        <a href="#channels">Omnichannel Engine</a>
-        <a href="#ladder">Value Ladder</a>
-        <a href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Free Audit Call</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo-link" href="#">
+        <img src="logo.png" alt="HK Media" class="logo-img" />
+      </a>
+      <nav class="nav-group">
+        <a href="#one-time">One-Time Setup</a>
+        <a href="#retainers">Monthly Retainers</a>
+        <a href="#how-it-works">How It Works</a>
+        <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Book Strategy Call</a>
       </nav>
-      <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-        Book Free Audit Call
-      </a>
-    </header>
-
-    <section class="hero">
-      <div class="badge">Real Estate Omnichannel Acquisition System</div>
-      <h1>Turn Cold Property Buyers &amp; Investors Into Qualified Viewing Calls</h1>
-      <p>
-        Engineered by HK Media for real estate brokerages, developers, and buyer agents — combining high-converting listing funnels, digital agent cards, paid social retargeting, and instant Calendly qualification.
-      </p>
-      <div class="cta-group">
-        <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-          Claim Your Free Funnel Audit
-        </a>
-        <a class="btn-ghost" href="#ladder">View $37 / $499 / $1,200 Tiers</a>
-      </div>
-    </section>
-
-    <section class="metrics">
-      <div class="metric-card"><strong>3x</strong><span>Faster Lead Qualification</span></div>
-      <div class="metric-card"><strong>24/7</strong><span>Buyer &amp; Investor Capture</span></div>
-      <div class="metric-card"><strong>100%</strong><span>Pixel &amp; CRM Tracked</span></div>
-      <div class="metric-card"><strong>Omnichannel</strong><span>Ads + Card + Funnel Sync</span></div>
-    </section>
-
-    <div class="section-head" id="channels">
-      <h2>Omnichannel Real Estate Architecture</h2>
-      <span>Every Click Connected</span>
     </div>
-    <section class="channels">
-      <div class="ch-box">
-        <strong>Meta &amp; TikTok Listing Ads</strong>
-        <span>Neighborhood hooks, ROI creatives, and retargeting pools for serious buyers.</span>
+  </header>
+
+  <main class="container">
+    <section class="panel hero">
+      <div class="eyebrow">Next-Gen Real Estate Growth · US · UK · UAE</div>
+      <h1>Executive Omnichannel Growth Systems for Real Estate Leaders</h1>
+      <p>Outpace legacy brokerages with verified outbound email, paid Meta, LinkedIn &amp; Google ad funnels, 24/7 AI lead qualification, and cloud CRM pipeline sync.</p>
+      <div class="hero-actions">
+        <a class="btn-burgundy" href="#retainers">Explore Monthly Retainers</a>
+        <a class="btn-dark" href="#one-time">One-Time Setup ($37 / $299)</a>
       </div>
-      <div class="ch-box">
-        <strong>Property &amp; Buyer Funnels</strong>
-        <span>Pre-qualification pages that filter budget, timeline, and financing before booking.</span>
-      </div>
-      <div class="ch-box">
-        <strong>Digital Agent Cards</strong>
-        <span>Shareable mobile cards with map pins, vCard save, tour links, and instant CTA.</span>
-      </div>
-      <div class="ch-box">
-        <strong>Calendly Call Routing</strong>
-        <span>Direct discovery &amp; private viewing slots with automated reminders.</span>
+      <div class="markets">
+        <span class="market-pill">United States (Acres &amp; Escrow)</span>
+        <span class="market-pill">United Kingdom (Freehold &amp; SDLT)</span>
+        <span class="market-pill">Dubai (RERA &amp; Payment Plans)</span>
       </div>
     </section>
 
-    <div class="section-head" id="ladder">
-      <h2>Real Estate Value Ladder</h2>
-      <span>Entry Card to Full Scale</span>
-    </div>
-    <section class="grid-3">
-      <article class="card">
-        <div>
-          <div class="tier-tag">Entry Asset</div>
-          <div class="price">$37</div>
-          <p>Digital Realtor Card &amp; Funnel Blueprint to replace static PDFs and business cards.</p>
-          <ul class="features">
-            <li>Mobile-first interactive agent card</li>
-            <li>Direct Calendly viewing &amp; call routing</li>
-            <li>Buyer hook &amp; lead-magnet checklist</li>
-            <li>100% creditable toward $499 or $1,200</li>
-          </ul>
-        </div>
-        <a class="btn-ghost" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-          Book $37 Card Walkthrough
-        </a>
-      </article>
-
-      <article class="card featured">
-        <div>
-          <div class="tier-tag">Sprint Funnel · Most Popular</div>
-          <div class="price">$499</div>
-          <p>Done-for-you real estate conversion funnel &amp; tracking built to capture seller/buyer leads.</p>
-          <ul class="features">
-            <li>Custom single-page property/buyer funnel</li>
-            <li>Calendly, form &amp; CRM webhook integration</li>
-            <li>Ad creative angles &amp; listing copy structure</li>
-            <li>Meta Pixel &amp; conversion event setup</li>
-          </ul>
-        </div>
-        <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-          Book $499 Sprint Audit
-        </a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tier-tag">Full Growth System</div>
-          <div class="price">$1,200</div>
-          <p>End-to-end omnichannel pipeline for teams scaling appointments and commission volume.</p>
-          <ul class="features">
-            <li>Everything in $37 Card &amp; $499 Sprint</li>
-            <li>Multi-channel Meta, TikTok &amp; retargeting ads</li>
-            <li>Weekly creative testing &amp; funnel optimization</li>
-            <li>Dedicated booking &amp; follow-up architecture</li>
-          </ul>
-        </div>
-        <a class="btn-ghost" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-          Apply for $1,200 System
-        </a>
-      </article>
-    </section>
-
-    <section class="audit-banner">
-      <div>
-        <h3>Want Us to Audit Your Current Real Estate Funnel?</h3>
-        <p>Grab a slot on Calendly and we’ll map where your ad traffic, card links, and follow-up are leaking leads.</p>
+    <section class="panel" id="one-time">
+      <div class="sec-head">
+        <h2>One-Time Launch Assets</h2>
+        <p>Start with your $37 global property card or launch the full $299 ads + email + Pro card bundle.</p>
       </div>
-      <a class="btn-gold" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">
-        Schedule Free Audit Call →
-      </a>
+
+      <div class="stack">
+        <article class="tier-card">
+          <div class="tier-kicker">One-Time · Digital Card</div>
+          <h3 class="tier-title">Global Digital Property Card</h3>
+          <div class="price-line"><span class="price-num">$37</span><span class="price-unit">/ one-time</span></div>
+          <ul class="feat-list">
+            <li>1-link mobile property card (US / UK / UAE)</li>
+            <li>Market-native currency &amp; Acres / SqFt logic</li>
+            <li>Interactive mortgage &amp; payment plan estimator</li>
+            <li>1-tap vCard, brochure modal &amp; Calendly booking</li>
+          </ul>
+          <div class="outcome-box">Best for solo agents &amp; brokers who want a high-converting global link immediately.</div>
+          <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Claim $37 Card on Calendly</a>
+          <a class="btn-dark" href="https://hkmediaglobal.github.io/travel-plan/" target="_blank" rel="noopener">Preview Live Global Card →</a>
+        </article>
+
+        <article class="tier-card">
+          <span class="ribbon">Best Value Bundle</span>
+          <div class="tier-kicker">One-Time · Ads + Email + Pro Card</div>
+          <h3 class="tier-title">Lead-Gen Launch Bundle</h3>
+          <div class="price-line"><span class="price-num">$299</span><span class="price-unit">/ one-time</span></div>
+          <ul class="feat-list">
+            <li>Pro Card Upgrade (custom domain, multi-desk &amp; up to 10 listings)</li>
+            <li>Meta &amp; LinkedIn Ads Setup built for lead generation</li>
+            <li>Cold Email Infra Setup (secondary domains, SPF/DKIM/DMARC &amp; warm-up)</li>
+            <li>Calendly audit funnel + lead-capture routing</li>
+          </ul>
+          <div class="outcome-box">Everything wired once so you start collecting qualified buyer &amp; investor leads fast.</div>
+          <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Launch $299 Bundle on Calendly</a>
+          <a class="btn-dark" href="https://hkmediaglobal.github.io/travel-plan/" target="_blank" rel="noopener">Preview Live Global Card →</a>
+        </article>
+      </div>
     </section>
 
-    <footer>HK Media · Real Estate Omnichannel Funnel &amp; Growth Engineering</footer>
-  </div>
+    <section class="panel" id="retainers">
+      <div class="sec-head">
+        <h2>Executive Monthly Retainers</h2>
+        <p>Ongoing acquisition, AI qualification, and pipeline management designed to pay for itself with a single closed deal.</p>
+      </div>
+
+      <div class="stack">
+        <article class="tier-card">
+          <div class="tier-kicker">Retainer · Outbound + Paid Ads</div>
+          <h3 class="tier-title">Omnichannel Demand Engine</h3>
+          <div class="price-line"><span class="price-num">$1,250</span><span class="price-unit">/ month</span></div>
+          <ul class="feat-list">
+            <li>Targeted B2B &amp; investor cold email campaigns</li>
+            <li>Meta &amp; LinkedIn paid lead-gen management</li>
+            <li>Verified US/UK/UAE buyer list building</li>
+            <li>CRM lead capture, tagging &amp; weekly CPL report</li>
+          </ul>
+          <div class="outcome-box">Outcome: Predictable weekly inbound &amp; outbound conversations without hiring an in-house team.</div>
+          <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Book Audit for Demand Engine</a>
+        </article>
+
+        <article class="tier-card">
+          <span class="ribbon">Most Popular · Full Stack</span>
+          <div class="tier-kicker">Retainer · Ads + AI Qualification</div>
+          <h3 class="tier-title">AI Revenue &amp; Ads Desk</h3>
+          <div class="price-line"><span class="price-num">$1,850</span><span class="price-unit">/ month</span></div>
+          <ul class="feat-list">
+            <li>Meta, LinkedIn &amp; Google retargeting funnels</li>
+            <li>24/7 AI lead qualification &amp; instant follow-ups</li>
+            <li>Automated Calendly &amp; viewing slot booking</li>
+            <li>Creative testing + no-show reminder sequences</li>
+          </ul>
+          <div class="outcome-box">Outcome: Zero cold leads dropped—every inquiry gets answered and routed within minutes.</div>
+          <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Book Audit for AI Revenue Desk</a>
+        </article>
+
+        <article class="tier-card">
+          <div class="tier-kicker">Retainer · Brokerages &amp; Builders</div>
+          <h3 class="tier-title">Brokerage Cloud Command</h3>
+          <div class="price-line"><span class="price-num">$2,500</span><span class="price-unit">/ month</span></div>
+          <ul class="feat-list">
+            <li>Full outbound + omnichannel paid ads scaling</li>
+            <li>24/7 AI desk &amp; multi-agent territory routing</li>
+            <li>Cloud CRM deal-room &amp; stage automation</li>
+            <li>Bi-weekly executive growth reviews &amp; priority SLA</li>
+          </ul>
+          <div class="outcome-box">Outcome: Complete fractional growth department for teams scaling across multiple markets.</div>
+          <a class="btn-burgundy" href="https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12" target="_blank" rel="noopener">Launch Cloud Command</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="how-it-works">
+      <div class="sec-head">
+        <h2>How We Launch Your Pipeline</h2>
+        <p>Clear 3-step rollout built for deliverability, clean tracking, and booked audit calls.</p>
+      </div>
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Infra &amp; Targeting</h3>
+          <p>Secondary domains, SPF/DKIM/DMARC records, CRM fields, and US/UK/UAE buyer cohorts set up cleanly.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Ads &amp; Smart Cards</h3>
+          <p>Paid lead-gen campaigns and outbound sequences route directly into your branded global property card.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>AI Desk &amp; Booking</h3>
+          <p>Automated follow-ups qualify buyers and book ready-to-talk prospects directly onto your Calendly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel form-card" id="book-audit">
+      <div class="sec-head">
+        <h2>Book Your 2027 Growth Architecture Call</h2>
+        <p>Select your package—your Calendly audit slot opens with your scope pre-filled.</p>
+      </div>
+      <form class="form-grid" onsubmit="goToCalendly(event)">
+        <input type="text" id="clientName" placeholder="Your Name" required />
+        <input type="text" id="brokerageName" placeholder="Brokerage / Developer Name" required />
+        <input type="email" id="clientEmail" placeholder="Work Email" required />
+        <select id="packageSelect">
+          <option value="Global Digital Property Card ($37 one-time)">Global Digital Property Card ($37 one-time)</option>
+          <option value="Lead-Gen Launch Bundle ($299 one-time)">Lead-Gen Launch Bundle ($299 one-time)</option>
+          <option value="Omnichannel Demand Engine ($1,250/mo)">Omnichannel Demand Engine ($1,250/mo)</option>
+          <option value="AI Revenue & Ads Desk ($1,850/mo)">AI Revenue &amp; Ads Desk ($1,850/mo)</option>
+          <option value="Brokerage Cloud Command ($2,500/mo)">Brokerage Cloud Command ($2,500/mo)</option>
+        </select>
+        <button type="submit" class="btn-burgundy">Continue to Calendly Audit Call</button>
+      </form>
+    </section>
+
+    <footer>
+      <div>© 2027 HK Media · Next-Gen Real Estate Growth · US / UK / UAE</div>
+      <div class="footer-pill">hkmediaglobal.github.io</div>
+    </footer>
+  </main>
+
+  <script>
+    function goToCalendly(e) {
+      e.preventDefault();
+      const base = "https://calendly.com/hamnakhalid/get-your-free-audit-call?month=2026-12";
+      const name = encodeURIComponent(document.getElementById("clientName").value.trim());
+      const email = encodeURIComponent(document.getElementById("clientEmail").value.trim());
+      const pkg = encodeURIComponent(
+        document.getElementById("packageSelect").value + " — " + document.getElementById("brokerageName").value.trim()
+      );
+      window.open(`${base}&name=${name}&email=${email}&a1=${pkg}`, "_blank", "noopener");
+    }
+  </script>
 </body>
 </html>
